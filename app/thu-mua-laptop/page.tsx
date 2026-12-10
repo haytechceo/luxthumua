@@ -185,6 +185,13 @@ export default function ThuMuaLaptopPage() {
                   </div>
                 ))}
               </div>
+              <p className="mt-6 text-muted-foreground">
+                Nếu ở Hà Nội, xem{" "}
+                <Link href="/tin-tuc/ban-laptop-cu-ha-noi-gui-cau-hinh" className="text-green-700 underline underline-offset-4">
+                  cách gửi cấu hình laptop để nhận báo giá sơ bộ
+                </Link>
+                .
+              </p>
               <div className="mt-6 rounded-lg bg-yellow-50 border border-yellow-200 p-6">
                 <p className="text-sm text-gray-700">
                   <strong>Lưu ý:</strong> Toàn bộ quy trình chỉ mất 20-30 phút. Nhanh chóng, tiện lợi, không mất phí.
