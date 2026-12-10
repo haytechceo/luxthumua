@@ -64,7 +64,7 @@ export default function TinTucPage() {
               <div className="relative aspect-video bg-muted">
                 <Image
                   src={article.image}
-                  alt={article.title}
+                  alt={article.imageAlt ?? article.title}
                   fill
                   className="object-cover transition-transform group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
