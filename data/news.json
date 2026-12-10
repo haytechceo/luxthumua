@@ -1,6 +1,396 @@
 {
   "articles": [
     {
+      "slug": "thu-mua-samsung-galaxy-s-cu-go-vap",
+      "title": "Thu mua Samsung Galaxy S cũ ở Gò Vấp, hỏi giá thế nào?",
+      "description": "Định bán Galaxy S ở Gò Vấp? Gửi đúng model, dung lượng, ảnh màn hình và tình trạng sửa chữa để hỏi giá trước khi ghé Luxthumua.",
+      "image": "/images/services/6.png",
+      "imageAlt": "Điện thoại Samsung Galaxy với cụm camera sau và mặt màn hình",
+      "tags": [
+        "thu mua Samsung Gò Vấp",
+        "bán Galaxy S cũ",
+        "báo giá điện thoại Samsung"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "dung-phien-ban",
+          "title": "Tìm đúng phiên bản Samsung Galaxy S"
+        },
+        {
+          "id": "anh-tinh-trang",
+          "title": "Chụp màn hình sáng và các cạnh"
+        },
+        {
+          "id": "bao-gia-go-vap",
+          "title": "Hỏi giá rồi hẹn ghé Gò Vấp"
+        }
+      ],
+      "content": "Hai điện thoại Galaxy nhìn khá giống nhau có thể khác phiên bản và khác tình trạng. Nếu định bán máy ở Gò Vấp, anh chị nên gửi ảnh và thông tin máy trước. Luxthumua có thể trao đổi mức giá sơ bộ và hẹn kiểm tra máy tại 555 Quang Trung, Gò Vấp.\n\n## Tìm đúng phiên bản Samsung Galaxy S {#dung-phien-ban}\n\nVào **Cài đặt → Thông tin điện thoại** để xem tên và số hiệu kiểu máy. Gửi thêm dung lượng lưu trữ. Nếu máy là bản Plus hoặc Ultra, ghi đủ tên. Có thể che IMEI và số sê-ri trong ảnh ban đầu. [Cách tìm kiểu máy trên Samsung Galaxy](https://www.samsung.com/vn/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/)\n\n## Chụp màn hình sáng và các cạnh {#anh-tinh-trang}\n\nChụp mặt trước khi đang bật màn hình, mặt lưng, góc cấn, cụm camera và phần viền quanh cổng sạc. Nếu màn hình có sọc, ám màu hoặc chỗ cảm ứng khó bấm, quay một đoạn ngắn để thấy lỗi. Với bản Ultra có bút, cho biết bút còn hay đã mất. Máy từng thay màn, pin hoặc nắp lưng cũng nên nói trước.\n\n## Hỏi giá rồi hẹn ghé Gò Vấp {#bao-gia-go-vap}\n\nVí dụ, anh chị gửi “Galaxy S23 Ultra 256 GB, có bút, cấn cạnh dưới, màn còn cảm ứng, máy từng thay pin”. Kèm thời gian dự kiến ghé để bên em hẹn kiểm. Mức chốt được xác nhận sau khi xem đúng phiên bản và thử máy thực tế. [Gửi thông tin Galaxy để hỏi giá](/#contact-form) · [Dịch vụ thu mua Android](/dich-vu/thu-mua-android)"
+    },
+    {
+      "slug": "thu-mua-laptop-gaming-cu-sai-gon",
+      "title": "Thu mua laptop gaming cũ ở Sài Gòn, gửi cấu hình để hỏi giá",
+      "description": "Bán laptop gaming tại Sài Gòn? Xem cách gửi đúng GPU, RAM, SSD và sạc để Luxthumua báo sơ bộ trước khi kiểm tra máy.",
+      "image": "/images/services/1.png",
+      "imageAlt": "Laptop gaming mở màn hình trên mặt bàn tối",
+      "tags": [
+        "bán laptop gaming Sài Gòn",
+        "thu mua laptop RTX",
+        "báo giá laptop gaming"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "gui-gpu",
+          "title": "Gửi đúng chip, card đồ họa và ổ cứng"
+        },
+        {
+          "id": "loi-khi-choi",
+          "title": "Mô tả lỗi xảy ra khi chạy nặng"
+        },
+        {
+          "id": "hen-kiem-gaming",
+          "title": "Hẹn kiểm máy ở Sài Gòn"
+        }
+      ],
+      "content": "Tên dòng như Legion, TUF hay ROG đủ để nhận diện dòng máy, còn giá sẽ phụ thuộc cấu hình cụ thể. Nếu anh chị muốn bán laptop gaming tại Sài Gòn, gửi ảnh tem model và tên card đồ họa trước khi hẹn kiểm giúp tránh nhầm cấu hình.\n\n## Gửi đúng chip, card đồ họa và ổ cứng {#gui-gpu}\n\nBấm **Windows + R**, nhập **dxdiag**, rồi chụp mục **System** và các mục **Display** hoặc **Render** nếu có. Các màn hình này giúp nhận diện CPU, RAM và các GPU mà máy hiển thị. Ghi thêm dung lượng SSD và mã model trên đáy máy. Nếu đã nâng RAM hoặc ổ, gửi dung lượng hiện tại. [Hướng dẫn DxDiag của Microsoft](https://support.microsoft.com/en-us/windows/hardware/display-graphics/which-version-of-directx-is-on-your-pc)\n\n## Mô tả lỗi xảy ra khi chạy nặng {#loi-khi-choi}\n\nNếu máy chỉ tắt khi chơi game, quạt kêu khi nóng hoặc bị mất hình khi cắm sạc, ghi rõ điều kiện xảy ra. Gửi thêm ảnh thông số trên bộ sạc nếu còn. Sạc thiếu, sạc thay hoặc màn hình từng thay là những thông tin nên báo cùng cấu hình.\n\n## Hẹn kiểm máy ở Sài Gòn {#hen-kiem-gaming}\n\nLuxthumua có điểm tiếp nhận tại **555 Quang Trung, Gò Vấp**. Nếu muốn hỏi lịch kiểm chỗ khác, gửi phường và khung giờ có thể gặp. Trước khi bàn giao, sao lưu dữ liệu cần giữ và thống nhất cách xử lý tài khoản, ổ lưu trữ. [Gửi cấu hình nhận tư vấn báo giá](/#contact-form) · [Dịch vụ thu mua laptop gaming](/dich-vu/thu-mua-laptop-gaming)"
+    },
+    {
+      "slug": "ban-apple-watch-cu-ha-noi",
+      "title": "Bán Apple Watch cũ ở Hà Nội, chuẩn bị gì để hỏi thu mua?",
+      "description": "Gửi đời Apple Watch, cỡ mặt, bản GPS hoặc Cellular và tình trạng pin để Luxthumua kiểm tra khả năng thu trước khi hẹn tại Hà Nội.",
+      "image": "/images/services/smartwatch.jpg",
+      "imageAlt": "Đồng hồ thông minh mặt vuông với núm xoay và dây đeo",
+      "tags": [
+        "bán Apple Watch Hà Nội",
+        "hỏi giá Apple Watch cũ",
+        "thu mua đồng hồ thông minh"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "doi-dong-ho",
+          "title": "Phân biệt đời máy, cỡ mặt và bản kết nối"
+        },
+        {
+          "id": "pin-man-hinh",
+          "title": "Cho biết mức pin và các lỗi dễ bỏ sót"
+        },
+        {
+          "id": "huy-ghep-doi",
+          "title": "Bàn giao đồng hồ sau khi hủy ghép đôi"
+        }
+      ],
+      "content": "Nếu muốn bán Apple Watch, hãy gửi đời máy, cỡ mặt, bản GPS hay GPS + Cellular và thông tin pin đang hiển thị. Luxthumua sẽ xem tình trạng cụ thể rồi phản hồi khả năng tiếp nhận và hẹn kiểm tra nếu phù hợp.\n\n## Phân biệt đời máy, cỡ mặt và bản kết nối {#doi-dong-ho}\n\nMở ứng dụng **Watch** trên iPhone đang ghép đôi, vào **Đồng hồ của tôi → Cài đặt chung → Giới thiệu**. Gửi tên kiểu máy cùng ảnh mặt lưng nếu chữ còn đọc được. Ghi thêm đồng hồ còn đế sạc, dây đeo và hộp hay không. Nếu đã đổi dây, nói rõ dây đang gửi kèm.\n\n## Cho biết mức pin và các lỗi dễ bỏ sót {#pin-man-hinh}\n\nNếu máy còn mở được, trên đồng hồ vào **Cài đặt → Pin → Tình trạng pin** để xem dung lượng tối đa. Chụp mặt kính dưới ánh sáng và thử núm xoay, nút bên, sạc. Nếu kính nứt hoặc đồng hồ chưa ghép đôi lại được, ghi rõ tình trạng để bên em xác nhận có thể xem máy hay cần bổ sung thông tin.\n\n## Bàn giao đồng hồ sau khi hủy ghép đôi {#huy-ghep-doi}\n\nKhi hai bên đã thống nhất giao dịch, hủy ghép đôi trên iPhone của anh chị để xóa dữ liệu và xử lý Khóa kích hoạt theo hướng dẫn Apple. Anh chị tự nhập mật khẩu tài khoản trên thiết bị của mình. Ở Hà Nội, hỏi trước lịch kiểm tại **85 Tam Khương** hoặc gửi khu vực muốn hẹn. [Gửi thông tin hỏi thu Apple Watch](/#contact-form) · [Hướng dẫn hủy ghép đôi của Apple](https://support.apple.com/vi-vn/guide/watch/apd4ad3571d9/27/watchos/27)"
+    },
+    {
+      "slug": "thu-mua-pc-gaming-cu-tphcm",
+      "title": "Thu mua PC gaming cũ tại TP.HCM, gửi gì để báo giá cả bộ?",
+      "description": "Bán PC gaming tại TP.HCM? Gửi tên CPU, card đồ họa, RAM, ổ cứng và phụ kiện bán kèm để hẹn kiểm từng bộ máy.",
+      "image": "/images/services/computer.jpg",
+      "imageAlt": "Thùng PC gaming có mặt kính, card đồ họa và quạt tản nhiệt",
+      "tags": [
+        "thu mua PC gaming TP.HCM",
+        "bán máy tính bàn cũ",
+        "báo giá PC nguyên bộ"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "linh-kien",
+          "title": "Ghi rõ cấu hình đang lắp"
+        },
+        {
+          "id": "may-co-loi",
+          "title": "Báo rõ lỗi và thiết bị đi cùng"
+        },
+        {
+          "id": "hen-pc",
+          "title": "Hỏi lịch kiểm theo khu vực"
+        }
+      ],
+      "content": "Khi bán PC gaming, thống nhất trước anh chị bán riêng thùng máy hay kèm màn hình. Sau đó gửi cấu hình hiện tại. Hai bộ dùng chung tên vỏ có thể khác card, nguồn và dung lượng ổ, nên ảnh thùng máy chỉ là một phần của thông tin báo giá.\n\n## Ghi rõ cấu hình đang lắp {#linh-kien}\n\nGửi tên CPU và GPU, RAM, dung lượng SSD hoặc HDD, model nguồn nếu thấy được và model màn hình nếu bán kèm. Dùng **dxdiag** để chụp phần hệ thống và phần đồ họa khi máy còn hoạt động. Kèm ảnh bên ngoài và mặt cổng. Nếu bên trong có tem đọc được qua kính thì chụp thêm từ ngoài. [Cách mở DxDiag của Microsoft](https://support.microsoft.com/en-us/windows/hardware/display-graphics/which-version-of-directx-is-on-your-pc)\n\n## Báo rõ lỗi và thiết bị đi cùng {#may-co-loi}\n\nNêu tình trạng máy như bấm nguồn quạt chạy nhưng không lên hình, mất hình sau một lúc hoặc thỉnh thoảng tự khởi động lại. Nếu bán màn hình, báo kích thước, model, điểm chết hoặc đường sọc nếu có. Ghi riêng bàn phím, chuột hay dây nguồn để hai bên biết phạm vi kiểm.\n\n## Hỏi lịch kiểm theo khu vực {#hen-pc}\n\nPC có màn hình và nhiều dây khá cồng kềnh. Anh chị gửi phường, số lượng thiết bị và điều kiện mang máy ra để Luxthumua xác nhận có thể hẹn tại chỗ hay cần mang tới điểm tiếp nhận. Nếu muốn giữ ổ chứa dữ liệu, nói cùng lúc hỏi giá để cấu hình báo giá phản ánh đúng bộ định bán. [Gửi thông tin PC gaming](/#contact-form) · [Thông tin thu mua máy tính để bàn](/tin-tuc/thu-mua-may-tinh-cu)"
+    },
+    {
+      "slug": "ban-ipad-wifi-cellular-cu",
+      "title": "Bán iPad Wi-Fi hay Cellular, xem phiên bản trước khi hỏi giá",
+      "description": "Cách nhận biết iPad Wi-Fi và Wi-Fi + Cellular, kiểm tra dung lượng, màn hình và phụ kiện để hỏi giá thu mua đúng máy.",
+      "image": "/images/services/tablet.jpg",
+      "imageAlt": "Hai máy tính bảng iPad đặt cạnh nhau trên mặt bàn",
+      "tags": [
+        "thu mua iPad cũ",
+        "iPad Wi-Fi Cellular",
+        "báo giá iPad"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "kiem-model",
+          "title": "Tra model iPad để biết bản Wi-Fi hay Cellular"
+        },
+        {
+          "id": "kiem-may",
+          "title": "Ghi rõ màn hình, cổng sạc và phụ kiện"
+        },
+        {
+          "id": "gui-ipad",
+          "title": "Hỏi giá trước khi xóa dữ liệu"
+        }
+      ],
+      "content": "Cùng tên iPad Air hoặc iPad Pro có thể có bản Wi-Fi và Wi-Fi + Cellular. Nếu định bán, hãy gửi mã kiểu máy, dung lượng và tình trạng màn hình. Chỉ nhìn mặt lưng hoặc khay SIM có thể gây nhầm, nhất là với mẫu dùng eSIM.\n\n## Tra model iPad để biết bản Wi-Fi hay Cellular {#kiem-model}\n\nVào **Cài đặt → Cài đặt chung → Giới thiệu**. Chạm vào mục kiểu máy nếu đang hiển thị mã linh kiện để xem số hiệu model bắt đầu bằng A. Tra số hiệu trên danh sách Apple để biết đời, kích thước và bản kết nối. Gửi kèm dung lượng lưu trữ, che số sê-ri trong ảnh nhắn ban đầu. [Cách xác định kiểu máy iPad của Apple](https://support.apple.com/vi-vn/108043)\n\n## Ghi rõ màn hình, cổng sạc và phụ kiện {#kiem-may}\n\nChụp mặt trước lúc màn đang sáng, mép vỏ và mặt lưng. Nếu cảm ứng có điểm khó vuốt, vỏ cong hoặc có đốm sáng, chụp rõ chỗ lỗi. Ghi Apple Pencil, bàn phím hoặc bộ sạc thành từng dòng nếu muốn bán cùng. Báo các lần thay màn hoặc sửa cổng nếu biết.\n\n## Hỏi giá trước khi xóa dữ liệu {#gui-ipad}\n\nGửi ảnh và model để trao đổi trước. Sau khi thống nhất giao dịch, sao lưu nội dung cần giữ và làm theo hướng dẫn Apple về đăng xuất và xóa thiết bị. Luxthumua sẽ xác nhận điều kiện thu mua theo máy thực tế. [Hỏi giá iPad theo model](/#contact-form) · [Dịch vụ thu mua máy tính bảng](/dich-vu/thu-mua-may-tinh-bang) · [Hướng dẫn chuẩn bị iPad trước khi bán](https://support.apple.com/vi-vn/109511)"
+    },
+    {
+      "slug": "thu-mua-macbook-air-m1-m2-ha-noi",
+      "title": "Thu mua MacBook Air M1, M2 ở Hà Nội, kiểm gì trước khi bán?",
+      "description": "Bán MacBook Air M1 hoặc M2 tại Hà Nội? Gửi đúng chip, RAM, SSD, pin và bộ sạc để hỏi giá trước khi ghé Tam Khương.",
+      "image": "/images/news/covers/macbook-air-bao-gia.jpg",
+      "imageAlt": "MacBook Air và dây sạc trên bàn sáng trong phòng làm việc",
+      "tags": [
+        "thu mua MacBook Air Hà Nội",
+        "bán MacBook Air M1",
+        "báo giá MacBook Air M2"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "chip-ram-ssd",
+          "title": "Chụp thông tin chip, RAM và SSD"
+        },
+        {
+          "id": "pin-sac",
+          "title": "Báo tình trạng pin và sạc đang dùng"
+        },
+        {
+          "id": "hen-tam-khuong",
+          "title": "Hẹn kiểm máy ở Tam Khương"
+        }
+      ],
+      "content": "Với MacBook Air M1 và M2, chỉ cần gửi vài ảnh đúng chỗ là bên thu mua có thể nhận diện đời máy và cấu hình. Nếu ở Hà Nội, anh chị có thể hỏi giá trước khi hẹn ghé **85 Tam Khương**.\n\n## Chụp thông tin chip, RAM và SSD {#chip-ram-ssd}\n\nMở menu **Apple → Giới thiệu về máy Mac này** để xem tên máy, chip và bộ nhớ. Gửi thêm dung lượng ổ trong phần thông tin lưu trữ. Ví dụ “MacBook Air M2 13 inch, RAM 16 GB, SSD 512 GB”. Nếu có ảnh, che số sê-ri trước khi gửi. [Cách tìm tên kiểu máy Mac của Apple](https://support.apple.com/vi-vn/102767)\n\n## Báo tình trạng pin và sạc đang dùng {#pin-sac}\n\nMở **Thông tin hệ thống → Nguồn** để xem số chu kỳ sạc. Gửi ảnh phần sức khỏe pin nếu máy hiển thị, cùng ảnh bộ sạc, màn hình khi sáng và các cạnh. Ghi rõ nếu đã thay pin, thay màn hoặc cổng sạc lúc nhận lúc không. [Cách xem chu kỳ sạc của Apple](https://support.apple.com/vi-vn/102888)\n\n## Hẹn kiểm máy ở Tam Khương {#hen-tam-khuong}\n\nBên em đối chiếu cấu hình, thử màn hình, bàn phím, sạc và pin trước khi chốt. Anh chị nên sao lưu tài liệu trước buổi hẹn. Chỉ thực hiện các bước xóa máy sau khi đã thống nhất bàn giao và chọn hướng dẫn phù hợp với phiên bản macOS. [Gửi thông tin MacBook Air để hỏi giá](/#contact-form) · [Dịch vụ thu mua MacBook](/dich-vu/thu-mua-macbook)"
+    },
+    {
+      "slug": "thu-mua-mac-mini-m1-m2-m4-sai-gon",
+      "title": "Thu mua Mac mini M1, M2, M4 ở Sài Gòn, gửi đúng cấu hình",
+      "description": "Hỏi thu Mac mini tại Sài Gòn? Xem cách gửi đời chip M1, M2, M4 hoặc bản Pro, dung lượng SSD và thông tin bàn giao.",
+      "image": "/images/news/covers/mac-mini-chip-m.jpg",
+      "imageAlt": "Máy Mac mini nhỏ màu bạc và dây kết nối trên bàn",
+      "tags": [
+        "thu mua Mac mini Sài Gòn",
+        "bán Mac mini M1 M2 M4",
+        "báo giá Mac mini"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "chip-m-va-pro",
+          "title": "Ghi đúng tên chip và bộ nhớ"
+        },
+        {
+          "id": "phan-biet-phu-kien",
+          "title": "Tách máy với phụ kiện định bán"
+        },
+        {
+          "id": "hen-kiem-mini",
+          "title": "Hỏi khả năng thu và hẹn kiểm"
+        }
+      ],
+      "content": "Nếu định bán Mac mini M1, M2 hoặc M4 ở Sài Gòn, gửi đúng đời chip và dung lượng thật trước khi hẹn. Có những bản nhìn giống nhau nhưng khác chip thường và Pro, hoặc khác dung lượng bộ nhớ.\n\n## Ghi đúng tên chip và bộ nhớ {#chip-m-va-pro}\n\nTrên máy, bấm **Apple → Giới thiệu về máy Mac này** rồi chụp tên chip và bộ nhớ. Gửi thêm dung lượng SSD. Với M2 hoặc M4, ghi rõ nếu máy là bản Pro. Nếu không có màn hình để mở máy, gửi ảnh máy, mặt có các cổng và mã model khi đọc được. [Danh sách kiểu máy Mac mini của Apple](https://support.apple.com/en-au/102852)\n\n## Tách máy với phụ kiện định bán {#phan-biet-phu-kien}\n\nCho biết anh chị bán riêng Mac mini và dây nguồn hay kèm màn hình, hub, chuột hoặc bàn phím. Nếu màn hình rời có lỗi, mô tả riêng để việc kiểm phần máy và phần màn hình rõ ràng. Nếu có lỗi cổng, Wi-Fi hay khởi động, gửi đoạn quay lỗi khi có thể.\n\n## Hỏi khả năng thu và hẹn kiểm {#hen-kiem-mini}\n\nGửi cấu hình, ảnh và khu vực để Luxthumua phản hồi tình trạng có thể tiếp nhận. Nếu hẹn ghé **555 Quang Trung, Gò Vấp**, xác nhận trước có cần mang dây màn hình hoặc phụ kiện nào để kiểm. Sao lưu dữ liệu, rồi xử lý tài khoản và xóa máy khi đã thống nhất bàn giao. [Gửi thông tin Mac mini](/#contact-form) · [Hướng dẫn chuẩn bị máy Mac của Apple](https://support.apple.com/vi-vn/102773)"
+    },
+    {
+      "slug": "ban-mac-mini-intel-cu-dong-da",
+      "title": "Bán Mac mini Intel cũ ở Đống Đa, cần kiểm tra những gì?",
+      "description": "Mac mini Intel đời cũ còn hỏi thu được không? Gửi đời máy, chip, RAM, ổ cứng và tình trạng khởi động trước khi hẹn ở Hà Nội.",
+      "image": "/images/news/covers/mac-mini-intel-cu.jpg",
+      "imageAlt": "Máy Mac mini Intel thân thấp màu xám và dây nguồn đi kèm",
+      "tags": [
+        "bán Mac mini Intel",
+        "thu mua Mac mini Đống Đa",
+        "Mac mini cũ Hà Nội"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "xem-doi-intel",
+          "title": "Xác định đời máy và cấu hình hiện tại"
+        },
+        {
+          "id": "kiem-loi-cu",
+          "title": "Ghi rõ tình trạng khởi động và ổ lưu trữ"
+        },
+        {
+          "id": "hoi-truoc-dong-da",
+          "title": "Hỏi lịch trước khi mang máy tại Đống Đa"
+        }
+      ],
+      "content": "Nếu còn chiếc Mac mini Intel ít dùng ở Đống Đa, anh chị vẫn có thể gửi thông tin để hỏi khả năng tiếp nhận. Đời máy, loại ổ và việc máy còn khởi động ổn ảnh hưởng nhiều hơn màu vỏ hoặc dung lượng ghi trên hộp cũ.\n\n## Xác định đời máy và cấu hình hiện tại {#xem-doi-intel}\n\nVào **Apple → Giới thiệu về máy Mac này** để kiểm tra năm model và bộ xử lý Intel. Gửi RAM, dung lượng ổ và ghi thêm nếu từng nâng cấp. Nếu máy không lên hình, chụp mã trên vỏ khi nhìn được, các cổng sau và nói rõ đã thử dây màn hình khác chưa. [Xác định kiểu máy Mac mini](https://support.apple.com/en-au/102852)\n\n## Ghi rõ tình trạng khởi động và ổ lưu trữ {#kiem-loi-cu}\n\nCho biết máy chạy vào macOS bình thường, đứng ở logo hay chỉ nghe quạt. Nêu lỗi mạng, HDMI hoặc cổng USB nếu có. Máy cũ từng chạy nhiều năm có thể đã đổi ổ hoặc có dữ liệu công việc. Sao lưu trước và thỏa thuận nếu anh chị muốn giữ riêng ổ có dữ liệu.\n\n## Hỏi lịch trước khi mang máy tại Đống Đa {#hoi-truoc-dong-da}\n\nGửi ảnh cấu hình, dây nguồn và thời gian có thể qua **85 Tam Khương, Hà Nội**. Luxthumua sẽ xác nhận có thể kiểm đời máy đó hay cần thêm ảnh. Giá sơ bộ còn tùy tình trạng sau khi cắm thử và kiểm máy. Nếu dùng dòng chip M, xem [cách chuẩn bị thông tin Mac mini M1, M2, M4](/tin-tuc/thu-mua-mac-mini-m1-m2-m4-sai-gon). [Hỏi thu Mac mini Intel](/#contact-form)"
+    },
+    {
+      "slug": "hoi-gia-dien-thoai-cu-ninh-binh",
+      "title": "Bán điện thoại cũ ở Ninh Bình, hỏi giá qua ảnh trước khi đi",
+      "description": "Ở Ninh Bình và muốn bán điện thoại cũ? Xem ảnh nào cần chụp, cách hỏi giá và xác nhận hình thức giao nhận với Luxthumua.",
+      "image": "/images/services/4.png",
+      "imageAlt": "Mặt lưng và cụm camera của điện thoại dùng để kiểm tình trạng",
+      "tags": [
+        "bán điện thoại cũ Ninh Bình",
+        "hỏi giá điện thoại từ xa",
+        "thu mua điện thoại Ninh Bình"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "bo-anh-dien-thoai",
+          "title": "Gửi tên máy và một bộ ảnh dưới ánh sáng"
+        },
+        {
+          "id": "hoi-giao-nhan",
+          "title": "Xác nhận cách giao nhận trước"
+        },
+        {
+          "id": "bao-ve-du-lieu",
+          "title": "Giữ dữ liệu và thông tin tài khoản an toàn"
+        }
+      ],
+      "content": "Ở Ninh Bình, anh chị có thể gửi ảnh và thông tin điện thoại để hỏi giá trước khi sắp xếp đi. Hãy hỏi Luxthumua xác nhận cách giao nhận theo khu vực và loại máy ngay từ đầu, nhất là khi anh chị ở xa hoặc máy đang lỗi.\n\n## Gửi tên máy và một bộ ảnh dưới ánh sáng {#bo-anh-dien-thoai}\n\nGhi hãng, model, dung lượng và các lỗi đang gặp. Chụp mặt trước khi bật màn hình, mặt lưng, góc trầy cấn và cổng sạc. Nếu máy không mở, gửi ảnh lúc cắm sạc và nói rõ máy có rung, có tiếng hay hoàn toàn im. Cho biết máy đã sửa gì và có sạc hoặc hộp bán kèm hay không.\n\n## Xác nhận cách giao nhận trước {#hoi-giao-nhan}\n\nKèm tên xã hoặc phường tại Ninh Bình và khung giờ anh chị có thể trao đổi. Hỏi bên em có thể kiểm máy theo hình thức nào, cách xác nhận giá cuối và cách xử lý nếu hai bên chưa thống nhất. Nếu dự định mang lên Hà Nội, hẹn trước tại **85 Tam Khương** để biết cần mang gì. Chỉ gửi thiết bị khi đã nhận được xác nhận về hình thức giao nhận.\n\n## Giữ dữ liệu và thông tin tài khoản an toàn {#bao-ve-du-lieu}\n\nSao lưu ảnh, danh bạ và dữ liệu cần dùng. Che số sê-ri, IMEI và thông báo cá nhân trong ảnh báo giá công khai. Khi thống nhất bán, tự đăng xuất tài khoản và xóa điện thoại theo hướng dẫn của hãng. [Gửi ảnh để hỏi giá điện thoại](/#contact-form) · [Xem điểm liên hệ Luxthumua](/lien-he)"
+    },
+    {
+      "slug": "ban-laptop-van-phong-cu-thu-duc",
+      "title": "Bán laptop văn phòng cũ ở Thủ Đức, hỏi giá và hẹn kiểm máy",
+      "description": "Cách gửi cấu hình laptop văn phòng, tình trạng bản lề và sạc để Luxthumua xem xét báo giá cho khách ở khu Thủ Đức.",
+      "image": "/images/services/3.png",
+      "imageAlt": "Laptop Windows đặt mở màn hình trên bàn làm việc",
+      "tags": [
+        "bán laptop cũ Thủ Đức",
+        "thu mua laptop văn phòng",
+        "hẹn kiểm laptop Thủ Đức"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "ma-laptop-van-phong",
+          "title": "Tìm mã máy và dung lượng thực tế"
+        },
+        {
+          "id": "thu-nhung-gi",
+          "title": "Thử bản lề, bàn phím và thời lượng dùng pin"
+        },
+        {
+          "id": "hen-o-thu-duc",
+          "title": "Gửi khu vực để hỏi lịch kiểm ở Thủ Đức"
+        }
+      ],
+      "content": "Một chiếc laptop văn phòng có thể còn chạy tốt nhưng đã chai pin, lỏng bản lề hoặc từng thay sạc. Nếu ở khu Thủ Đức, anh chị gửi các điểm này cùng cấu hình để trao đổi trước rồi mới chọn ghé điểm tiếp nhận hay hỏi lịch kiểm theo khu vực.\n\n## Tìm mã máy và dung lượng thực tế {#ma-laptop-van-phong}\n\nGửi tên model ở đáy máy hoặc trong **Cài đặt → Hệ thống → Giới thiệu**, thêm tên CPU và dung lượng RAM. Xem dung lượng ổ ở phần lưu trữ. Nếu laptop doanh nghiệp có mã gần giống nhau, chụp rõ nhãn model và che mã số tài sản của cơ quan nếu có.\n\n## Thử bản lề, bàn phím và thời lượng dùng pin {#thu-nhung-gi}\n\nChụp màn hình đang mở, ảnh hai bản lề, đầu sạc và mặt vỏ. Mô tả tình trạng bật máy, phím kẹt hoặc pin chỉ chạy được khi cắm điện. Nếu máy còn tài khoản hoặc quản lý của doanh nghiệp, kiểm tra quyền bàn giao với đơn vị sở hữu trước khi hẹn.\n\n## Gửi khu vực để hỏi lịch kiểm ở Thủ Đức {#hen-o-thu-duc}\n\nGhi phường, số lượng máy và khung giờ muốn hẹn. Luxthumua sẽ phản hồi cách tiếp nhận phù hợp với vị trí và tình trạng máy. Nếu cần chủ động mang qua cửa hàng, điểm TP.HCM đang công bố ở **555 Quang Trung, Gò Vấp**. [Gửi cấu hình laptop để hỏi giá](/#contact-form) · [Thông tin dịch vụ thu mua laptop](/thu-mua-laptop)"
+    },
+    {
+      "slug": "ban-ipad-cu-tay-mo-ha-noi",
+      "title": "Bán iPad cũ ở Tây Mỗ, chuẩn bị máy đã dùng đi học hoặc đi làm",
+      "description": "Ở Tây Mỗ muốn bán iPad? Kiểm tra tài khoản, màn hình, phụ kiện và hỏi trước lịch kiểm máy với Luxthumua Hà Nội.",
+      "image": "/images/services/5.png",
+      "imageAlt": "iPad đang bật màn hình và đặt trên bàn",
+      "tags": [
+        "bán iPad cũ Tây Mỗ",
+        "thu mua iPad Hà Nội",
+        "chuẩn bị iPad trước khi bán"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "kiem-quyen-tai-khoan",
+          "title": "Kiểm tra ai có thể bàn giao iPad"
+        },
+        {
+          "id": "thu-man-va-but",
+          "title": "Thử màn, bút và bàn phím nếu bán kèm"
+        },
+        {
+          "id": "hoi-lich-tay-mo",
+          "title": "Hỏi lịch theo vị trí ở Tây Mỗ"
+        }
+      ],
+      "content": "Nếu đang ở Tây Mỗ và muốn bán iPad cũ của gia đình, hãy kiểm tra sớm máy đăng nhập tài khoản của ai và có phụ kiện nào bán kèm. Gom đủ thông tin này giúp buổi hẹn kiểm máy thuận tiện hơn.\n\n## Kiểm tra ai có thể bàn giao iPad {#kiem-quyen-tai-khoan}\n\nNếu iPad từng dùng cho con học, xác định ai giữ tài khoản Apple và dữ liệu trên máy. Với iPad do công ty hoặc trường cấp, kiểm tra quyền bán và việc quản lý thiết bị với đơn vị sở hữu. Chỉ xóa iPad khi đã sao lưu dữ liệu và thống nhất bàn giao. [Hướng dẫn chuẩn bị iPad trước khi bán của Apple](https://support.apple.com/vi-vn/109511)\n\n## Thử màn, bút và bàn phím nếu bán kèm {#thu-man-va-but}\n\nMở một trang ghi chú rồi thử vuốt ở mép và giữa màn hình. Nếu iPad dùng Apple Pencil, thử viết vài nét và ghi đời bút nếu biết. Chụp cổng sạc, góc móp và tình trạng màn hình lúc sáng. Gửi tên máy, dung lượng và ảnh phụ kiện riêng. [Cách xem bản iPad Wi-Fi hay Cellular](/tin-tuc/ban-ipad-wifi-cellular-cu)\n\n## Hỏi lịch theo vị trí ở Tây Mỗ {#hoi-lich-tay-mo}\n\nGửi khu vực, dòng iPad và giờ thuận tiện để Luxthumua xác nhận phương án kiểm. Nếu chọn đem tới cửa hàng, địa chỉ Hà Nội đang công bố là **85 Tam Khương**. [Gửi thông tin iPad để hỏi lịch và giá](/#contact-form)"
+    },
+    {
+      "slug": "thu-mua-macbook-pro-cu-dong-da",
+      "title": "Thu mua MacBook Pro cũ ở Đống Đa, cho máy đã sửa hoặc thiếu sạc",
+      "description": "Muốn bán MacBook Pro đã sửa, thiếu sạc hoặc lỗi màn ở Đống Đa? Gửi tình trạng cụ thể trước khi hẹn kiểm tại Hà Nội.",
+      "image": "/images/news/covers/macbook-pro-kiem-may.jpg",
+      "imageAlt": "MacBook Pro màu xám với cạnh vỏ và dây sạc trên bàn",
+      "tags": [
+        "thu mua MacBook Pro Đống Đa",
+        "bán MacBook đã sửa",
+        "MacBook Pro cũ Hà Nội"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "xac-dinh-macbook-pro",
+          "title": "Gửi đời, chip và màn hình"
+        },
+        {
+          "id": "mo-ta-may-da-sua",
+          "title": "Nói rõ đã sửa phần nào và lỗi còn lại"
+        },
+        {
+          "id": "hen-dong-da",
+          "title": "Hẹn kiểm trực tiếp ở Tam Khương"
+        }
+      ],
+      "content": "Nếu MacBook Pro đã từng sửa hoặc bộ sạc bị mất, anh chị có thể hỏi trước bằng ảnh thay vì mang máy đi ngay. Cho biết đúng đời máy, linh kiện đã thay nếu biết, và máy có thể bật để kiểm hay không.\n\n## Gửi đời, chip và màn hình {#xac-dinh-macbook-pro}\n\nTrong **Giới thiệu về máy Mac này**, chụp tên model, chip và lượng bộ nhớ. Ghi dung lượng ổ cùng kích thước màn hình nếu biết. Nếu máy không bật, gửi ảnh mặt đáy và hai cạnh, che số sê-ri trên ảnh công khai. [Cách xác định kiểu máy MacBook Pro của Apple](https://support.apple.com/vi-vn/108052)\n\n## Nói rõ đã sửa phần nào và lỗi còn lại {#mo-ta-may-da-sua}\n\nMô tả theo những gì anh chị biết, chẳng hạn đã thay pin và còn dùng được, màn hình có một đường sọc, hoặc sạc chập chờn ở một cổng. Nếu còn giấy sửa chữa, chụp phần mô tả linh kiện và che thông tin cá nhân. Khi thiếu sạc, báo trước để hai bên thống nhất cách thử máy.\n\n## Hẹn kiểm trực tiếp ở Tam Khương {#hen-dong-da}\n\nLuxthumua có điểm tiếp nhận tại **85 Tam Khương, Hà Nội**. Gửi lời mô tả và thời gian định qua để hỏi trước khả năng thu và cách kiểm. Nhớ sao lưu dữ liệu nếu máy vẫn mở được. [Gửi thông tin MacBook Pro để hỏi giá](/#contact-form) · [Dịch vụ thu mua MacBook](/dich-vu/thu-mua-macbook)"
+    },
+    {
+      "slug": "hoi-thu-mua-pc-van-phong-theo-lo-ha-noi",
+      "title": "Thanh lý PC văn phòng theo lô ở Hà Nội, lập danh sách thế nào?",
+      "description": "Chuẩn bị danh sách model, cấu hình, tình trạng và ổ lưu trữ trước khi hỏi Luxthumua về một lô máy tính văn phòng tại Hà Nội.",
+      "image": "/images/news/covers/pc-van-phong-theo-lo.jpg",
+      "imageAlt": "Một nhóm máy tính để bàn văn phòng cùng dây nguồn",
+      "tags": [
+        "thu mua PC văn phòng Hà Nội",
+        "thanh lý máy tính theo lô",
+        "bán máy tính doanh nghiệp"
+      ],
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "nhom-cau-hinh",
+          "title": "Lập một dòng cho mỗi nhóm máy giống nhau"
+        },
+        {
+          "id": "du-lieu-ban-giao",
+          "title": "Chốt phạm vi bàn giao và cách xử lý ổ cứng"
+        },
+        {
+          "id": "hoi-kiem-lo-pc",
+          "title": "Gửi số lượng và nơi đặt máy ở Hà Nội"
+        }
+      ],
+      "content": "Khi văn phòng ở Hà Nội cần thanh lý nhiều PC, chia máy theo các nhóm cấu hình sẽ giúp hai bên hẹn kiểm và đối chiếu dễ hơn. Anh chị có thể gửi danh sách gọn trước để Luxthumua xem khả năng tiếp nhận và phản hồi theo số lượng thực tế.\n\n## Lập một dòng cho mỗi nhóm máy giống nhau {#nhom-cau-hinh}\n\nGhi hãng, mã model, CPU, RAM, ổ lưu trữ, số lượng máy và phụ kiện đi cùng. Tách máy còn chạy với máy báo lỗi hoặc thiếu linh kiện thành hai nhóm. Với các bộ giống nhau, chụp ảnh một máy mẫu và ghi nếu có chiếc khác cấu hình. Màn hình, dây nguồn và bàn phím có thể kê thành các mục riêng.\n\n## Chốt phạm vi bàn giao và cách xử lý ổ cứng {#du-lieu-ban-giao}\n\nNếu cần giữ ổ cứng chứa dữ liệu nội bộ, đánh dấu các bộ bán không kèm ổ trước khi hỏi giá. Kiểm tra quyền thanh lý với người phụ trách tài sản. Anh chị có thể trao đổi trước về biên bản bàn giao, giờ ra vào tòa nhà và việc đưa máy xuống điểm tập kết để buổi kiểm thuận tiện hơn.\n\n## Gửi số lượng và nơi đặt máy ở Hà Nội {#hoi-kiem-lo-pc}\n\nKèm địa chỉ khu vực và khung thời gian có thể kiểm từng máy. Luxthumua sẽ phản hồi việc có thể nhận lô, lịch kiểm và cách báo giá. Với một bộ máy cá nhân, có thể ghi trực tiếp cấu hình và các lỗi đang gặp. [Gửi danh sách PC để hỏi phương án thu](/#contact-form) · [Thông tin thu mua máy tính để bàn](/tin-tuc/thu-mua-may-tinh-cu)"
+    },
+    {
       "slug": "ban-iphone-cu-go-vap",
       "title": "Bán iPhone cũ ở Gò Vấp nên hỏi gì trước khi ghé?",
       "description": "Muốn bán iPhone cũ ở Gò Vấp? Gửi đời máy, dung lượng và ảnh thực tế để nhận giá sơ bộ trước khi đến Luxthumua tại 555 Quang Trung.",
