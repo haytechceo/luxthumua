@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs"
 import { StructuredData } from "@/components/structured-data"
 import { getBreadcrumbSchema } from "@/lib/structured-data"
 import newsData from "@/data/news.json"
+import { posts } from "@/data/posts"
 import { Calendar, User, Tag } from "lucide-react"
 
 export const metadata: Metadata = {
@@ -29,7 +30,18 @@ export const metadata: Metadata = {
 }
 
 export default function TinTucPage() {
-  const articles = newsData.articles
+  const articles = [
+    ...newsData.articles,
+    ...posts.map(({ slug, title, description, image }) => ({
+      slug,
+      title,
+      description,
+      image,
+      imageAlt: title,
+      publishDate: undefined,
+      tags: [],
+    })),
+  ]
 
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Trang chủ", url: "https://luxthumua.com" },
@@ -71,31 +83,35 @@ export default function TinTucPage() {
                 />
               </div>
               <div className="p-4 sm:p-6">
-                <div className="flex items-center gap-2 mb-3 text-xs text-muted-foreground">
-                  <Calendar className="h-3.5 w-3.5" />
-                  <time dateTime={article.publishDate}>
-                    {new Date(article.publishDate).toLocaleDateString("vi-VN", {
-                      year: "numeric",
-                      month: "long",
-                      day: "numeric",
-                    })}
-                  </time>
-                </div>
+                {article.publishDate && (
+                  <div className="flex items-center gap-2 mb-3 text-xs text-muted-foreground">
+                    <Calendar className="h-3.5 w-3.5" />
+                    <time dateTime={article.publishDate}>
+                      {new Date(article.publishDate).toLocaleDateString("vi-VN", {
+                        year: "numeric",
+                        month: "long",
+                        day: "numeric",
+                      })}
+                    </time>
+                  </div>
+                )}
                 <h2 className="font-bold text-lg mb-2 line-clamp-2 group-hover:text-green-700 transition-colors">
                   {article.title}
                 </h2>
                 <p className="text-sm text-muted-foreground line-clamp-3 mb-4">{article.description}</p>
-                <div className="flex flex-wrap gap-2">
-                  {article.tags.slice(0, 2).map((tag) => (
-                    <span
-                      key={tag}
-                      className="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-muted text-xs text-muted-foreground"
-                    >
-                      <Tag className="h-3 w-3" />
-                      {tag}
-                    </span>
-                  ))}
-                </div>
+                {article.tags.length > 0 && (
+                  <div className="flex flex-wrap gap-2">
+                    {article.tags.slice(0, 2).map((tag) => (
+                      <span
+                        key={tag}
+                        className="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-muted text-xs text-muted-foreground"
+                      >
+                        <Tag className="h-3 w-3" />
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
             </Link>
           ))}
