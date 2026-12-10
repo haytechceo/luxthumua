@@ -41,7 +41,9 @@ for (const article of selected) {
   assert.match(html, /<title>[^<]+\| Luxthumua<\/title>/, `${path}: missing brand in page title`)
   assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/i, `${path}: excluded from indexing`)
   assert.match(image.headers.get("content-type") ?? "", /^image\//, `${path}: invalid cover image`)
-  assert(html.includes(`src="${article.image}"`), `${path}: cover image absent from the page`)
+  const cover = html.match(/<img\b[^>]*>/g)?.find((tag) => tag.includes(`src="${article.image}"`))
+  assert(cover, `${path}: cover image absent from the page`)
+  assert.match(cover, /\balt="[^"]+"/, `${path}: cover image is missing a description`)
   assert(html.includes('id="contact-form"') || html.includes('href="/#contact-form"') ||
     html.includes('href="https://zalo.me/0839600000"'), `${path}: missing way to request a quote`)
 

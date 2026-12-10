@@ -288,7 +288,7 @@ export default async function ArticlePage({ params }: PageProps) {
             <div className="relative aspect-video mb-8 rounded-lg overflow-hidden bg-muted">
               <Image
                 src={content.image}
-                alt={content.title}
+                alt={article?.imageAlt ?? content.title}
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 66vw"
