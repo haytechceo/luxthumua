@@ -1,6 +1,726 @@
 {
   "articles": [
     {
+      "slug": "thu-mua-dell-latitude-cu-dong-da",
+      "title": "Thu mua Dell Latitude cũ ở Đống Đa, cần gửi đúng mã máy",
+      "description": "Bán Latitude 5420, 5430 hay 7420? Gửi đúng model, cấu hình, pin và tình trạng cổng sạc trước khi hẹn ở Đống Đa.",
+      "tags": [
+        "thu mua Dell Latitude Đống Đa",
+        "bán Dell Latitude 5420",
+        "báo giá Latitude cũ"
+      ],
+      "image": "/images/news/covers/laptop-latitude.jpg",
+      "imageAlt": "Laptop văn phòng kiểu Dell Latitude mở trên bàn cùng sạc",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "ma-latitude",
+          "title": "Đọc mã Latitude và cấu hình đang dùng"
+        },
+        {
+          "id": "cong-sac-va-pin",
+          "title": "Ghi rõ cổng sạc, pin và màn hình"
+        },
+        {
+          "id": "hen-dong-da",
+          "title": "Hỏi giá trước khi qua Đống Đa"
+        }
+      ],
+      "content": "Nếu anh chị có Dell Latitude cũ muốn bán, gửi đủ mã máy và một ảnh cấu hình trước khi hẹn. Chỉ nói “Dell Latitude i5” dễ phải hỏi lại vì các đời chip, RAM, màn hình và tình trạng pin có thể khác nhau.\n\n## Đọc mã Latitude và cấu hình đang dùng {#ma-latitude}\n\nXem dòng model trong **Thông tin hệ thống** của Windows hoặc trên tem máy. Ghi đủ mã như Latitude 5420, 5430 hoặc 7420 rồi gửi tên CPU, RAM và dung lượng SSD hiện tại. Nếu cần tra cấu hình gốc bằng Service Tag, anh chị có thể tự tra trên trang Dell và gửi lại kết quả cần thiết. [Cách tìm model trên máy Dell](https://www.dell.com/support/kbdoc/en-us/000124353/how-to-find-the-product-model-of-your-dell-computer)\n\n## Ghi rõ cổng sạc, pin và màn hình {#cong-sac-va-pin}\n\nChụp cạnh có cổng sạc, sạc đang dùng, màn hình bật và mặt vỏ. Nói rõ máy chạy pin được bao lâu trong công việc thường ngày, có lỗi cổng xuất hình hay từng thay màn không. Nếu dùng sạc qua dock, nhắc việc đó để bên em biết cần chuẩn bị sạc thử.\n\n## Hỏi giá trước khi qua Đống Đa {#hen-dong-da}\n\nGửi ảnh cùng khung giờ muốn ghé để Luxthumua xác nhận cách tiếp nhận tại **đường Tam Khương, Đống Đa, Hà Nội**. Giá sau cùng được trao đổi khi đối chiếu đúng cấu hình và tình trạng thực tế. [Chuẩn bị thông tin bán laptop tại Hà Nội](/tin-tuc/ban-laptop-cu-ha-noi-gui-cau-hinh)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "thu-mua-dell-precision-cu-sai-gon",
+      "title": "Thu mua laptop Dell Precision cũ ở Sài Gòn, gửi cấu hình gì?",
+      "description": "Hỏi giá Dell Precision qua model, CPU, GPU, RAM, SSD và tình trạng khi làm đồ họa trước khi hẹn kiểm ở Sài Gòn.",
+      "tags": [
+        "thu mua Dell Precision Sài Gòn",
+        "bán laptop workstation cũ",
+        "báo giá Dell Precision"
+      ],
+      "image": "/images/news/covers/laptop-precision.jpg",
+      "imageAlt": "Laptop máy trạm kiểu Dell Precision trên bàn làm việc",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "cau-hinh-may-tram",
+          "title": "Gửi tên GPU được Windows nhận"
+        },
+        {
+          "id": "loi-khi-lam-do-hoa",
+          "title": "Mô tả lỗi theo đúng công việc"
+        },
+        {
+          "id": "hen-kiem-precision",
+          "title": "Hẹn thử mẫu công việc phù hợp"
+        }
+      ],
+      "content": "Với Dell Precision dùng làm đồ họa hoặc kỹ thuật, tên dòng máy chỉ là điểm bắt đầu. Để hỏi giá, anh chị gửi đúng card đồ họa hiện có và cấu hình sau các lần nâng cấp.\n\n## Gửi tên GPU được Windows nhận {#cau-hinh-may-tram}\n\nMở **dxdiag** để chụp mục System và các mục Display hoặc Render nếu có. Ghi tên GPU đúng như máy hiển thị, thay vì chỉ ghi “card rời”. Kèm model Precision, lượng RAM, dung lượng từng ổ và ảnh sạc. Nếu từng nâng RAM hoặc thêm SSD, mô tả phần đang lắp vào máy. [Cách mở DxDiag của Microsoft](https://support.microsoft.com/en-us/windows/hardware/display-graphics/which-version-of-directx-is-on-your-pc)\n\n## Mô tả lỗi theo đúng công việc {#loi-khi-lam-do-hoa}\n\nNếu máy mất hình lúc dựng bản vẽ, tắt khi xuất video hoặc chỉ chạy ổn khi cắm sạc, ghi thời điểm và tác vụ gây lỗi. Chụp cạnh cổng hay dùng, màn hình lúc sáng và ảnh cạnh vỏ để bên em chuẩn bị đúng cách kiểm.\n\n## Hẹn thử mẫu công việc phù hợp {#hen-kiem-precision}\n\nAnh chị có thể cho biết cần thử xuất hình hay xem khả năng nhận GPU khi hẹn tại Sài Gòn. Dùng nội dung thử không chứa bản vẽ hoặc tài liệu riêng của khách hàng. Mức chốt xác nhận sau kiểm máy. [Xem dịch vụ thu mua laptop](/thu-mua-laptop)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "thu-mua-thinkpad-t14-x1-carbon-cu",
+      "title": "Thu mua ThinkPad T14 và X1 Carbon cũ, xem đời máy trước",
+      "description": "Cách phân biệt đời ThinkPad T14, X1 Carbon đang dùng và gửi mã máy, CPU, cổng sạc, pin để báo giá đúng.",
+      "tags": [
+        "thu mua ThinkPad T14",
+        "bán X1 Carbon cũ",
+        "báo giá ThinkPad Lenovo"
+      ],
+      "image": "/images/news/covers/laptop-thinkpad.jpg",
+      "imageAlt": "Laptop kiểu ThinkPad với nút trỏ đỏ ở giữa bàn phím",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "gen-va-may-type",
+          "title": "Tìm đúng thế hệ và mã Machine Type"
+        },
+        {
+          "id": "thu-trackpoint",
+          "title": "Kiểm bàn phím, TrackPoint và cổng sạc"
+        },
+        {
+          "id": "hoi-gia-thinkpad",
+          "title": "Gửi lời nhắn ngắn gọn để hỏi giá"
+        }
+      ],
+      "content": "Tên ThinkPad T14 hoặc X1 Carbon chưa đủ để xác định cấu hình. Khi hỏi giá, đọc thêm thế hệ máy, CPU đang nhận và mã kiểu máy để tránh đối chiếu nhầm một đời khác.\n\n## Tìm đúng thế hệ và mã Machine Type {#gen-va-may-type}\n\nKiểm tra nhãn mặt đáy hoặc thông tin sản phẩm trong Lenovo Vantage nếu máy đang có ứng dụng. Gửi mã kiểu máy, tên CPU, RAM và SSD. Với T14, ghi rõ nền tảng AMD hoặc Intel theo máy đang chạy. Với X1 Carbon, ghi đúng chữ Gen nếu nhận diện được. [Cách tìm thông tin nhận dạng PC Lenovo](https://support.lenovo.com/us/en/solutions/ht510152)\n\n## Kiểm bàn phím, TrackPoint và cổng sạc {#thu-trackpoint}\n\nQuay thử vài phím và nút trỏ nếu anh chị thấy hiện tượng lúc được lúc không. Chụp cổng sạc, cạnh móp và mặt màn hình. Nếu từng thay bàn phím sang một bố cục khác, chụp rõ để bên em biết khi hẹn.\n\n## Gửi lời nhắn ngắn gọn để hỏi giá {#hoi-gia-thinkpad}\n\nVí dụ “ThinkPad T14 Gen 2, AMD, RAM 16 GB, SSD 512 GB, sạc USB-C còn, cổng sạc bên trái chập chờn”. Anh chị ghi thêm phường và giờ thuận tiện. Bên em sẽ xác nhận khả năng tiếp nhận trước buổi kiểm. [Xem hướng dẫn laptop văn phòng ở Thủ Đức](/tin-tuc/ban-laptop-van-phong-cu-thu-duc)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "thu-mua-hp-elitebook-840-cu-ha-noi",
+      "title": "Thu mua HP EliteBook 840 cũ ở Hà Nội, phân biệt đúng đời G",
+      "description": "Bán EliteBook 840 G7, G8 hay đời khác? Gửi Product Number, cấu hình, pin và thông tin bàn phím khi hỏi giá tại Hà Nội.",
+      "tags": [
+        "thu mua HP EliteBook Hà Nội",
+        "bán HP 840 G8",
+        "báo giá laptop HP cũ"
+      ],
+      "image": "/images/news/covers/laptop-elitebook.jpg",
+      "imageAlt": "Laptop văn phòng kiểu HP EliteBook vỏ bạc mở trên bàn",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "product-number",
+          "title": "Tìm Product Number của HP"
+        },
+        {
+          "id": "laptop-tung-dung-cong-ty",
+          "title": "Ghi rõ bàn phím, pin và tình trạng bàn giao"
+        },
+        {
+          "id": "hen-ha-noi",
+          "title": "Hỏi trước lịch kiểm tại Hà Nội"
+        }
+      ],
+      "content": "Cùng ghi EliteBook 840, các máy có thể khác đời G, nền tảng và cấu hình màn hình. Chụp thông tin sản phẩm trước khi hẹn giúp bên em nhận diện đúng máy anh chị muốn bán.\n\n## Tìm Product Number của HP {#product-number}\n\nDùng **HP System Information** nếu máy đã có, hoặc chụp phần Product Number trên nhãn. Cho biết đời G trên máy, CPU, RAM, ổ đang dùng và màn có cảm ứng hay không. Số sê-ri và tem tài sản có thể che trong ảnh báo giá ban đầu. [Cách xem thông tin máy HP](https://support.hp.com/ie-en/document/ish_6679471-6415184-16)\n\n## Ghi rõ bàn phím, pin và tình trạng bàn giao {#laptop-tung-dung-cong-ty}\n\nGửi ảnh bàn phím và sạc, báo nếu bàn phím từng thay, bản lề lỏng hoặc pin nhanh hết. Nếu đây là máy do công ty cấp, xác nhận quyền thanh lý và việc gỡ quản lý thiết bị với đơn vị sở hữu trước buổi hẹn.\n\n## Hỏi trước lịch kiểm tại Hà Nội {#hen-ha-noi}\n\nNhắn model cùng tình trạng thực tế để Luxthumua phản hồi. Nếu hẹn trực tiếp, hỏi trước giờ phù hợp ở **đường Tam Khương, Đống Đa, Hà Nội**. Anh chị có thể xem cách chuẩn bị với [laptop còn quản lý công ty](/tin-tuc/ban-laptop-con-quan-ly-cong-ty).\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "thu-mua-asus-vivobook-zenbook-oled-cu",
+      "title": "Bán Asus Vivobook hoặc Zenbook OLED cũ, chụp màn thế nào?",
+      "description": "Gửi mã Asus, ảnh màn OLED ở nền sáng và tối, vùng lưu ảnh hoặc sọc, pin và sạc để hỏi giá thu mua.",
+      "tags": [
+        "thu mua Asus Vivobook OLED",
+        "bán Zenbook OLED cũ",
+        "kiểm màn OLED laptop"
+      ],
+      "image": "/images/news/covers/laptop-asus-oled.jpg",
+      "imageAlt": "Laptop Asus kiểu văn phòng mở màn hình màu trên bàn",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "tim-ma-asus",
+          "title": "Tìm model trước khi nhắn"
+        },
+        {
+          "id": "chup-man-oled",
+          "title": "Chụp màn với nền sáng và tối"
+        },
+        {
+          "id": "hen-kiem-may-oled",
+          "title": "Nói rõ màn từng thay hay còn nguyên theo hiểu biết"
+        }
+      ],
+      "content": "Với Vivobook và Zenbook, cùng một tên tiếp thị có thể có nhiều mã. Nếu máy dùng màn OLED, ảnh chụp tình trạng màn và mã máy hữu ích hơn một ảnh vỏ chụp từ xa.\n\n## Tìm model trước khi nhắn {#tim-ma-asus}\n\nTìm mã máy trong ứng dụng MyASUS nếu máy có, trên mặt đáy hoặc hộp còn giữ. Anh chị có thể đối chiếu tài liệu theo mã ở ASUS. Gửi thêm CPU, RAM, SSD, kích thước màn và có cảm ứng hay không nếu chắc chắn. [Trang tra cứu model ASUS](https://www.asus.com/support/download-center/model/)\n\n## Chụp màn với nền sáng và tối {#chup-man-oled}\n\nMở một nền màu đơn rồi chụp bằng điện thoại ở độ sáng hay dùng. Nếu có sọc, vùng màu khác hoặc vết lưu ảnh nhìn rõ, chụp thêm đúng vùng đó. Nếu chỉ ảnh chụp mới thấy vệt nhưng nhìn trực tiếp màn bình thường, nói rõ để bên em kiểm lại khi hẹn.\n\n## Nói rõ màn từng thay hay còn nguyên theo hiểu biết {#hen-kiem-may-oled}\n\nNếu màn đã thay hoặc anh chị chưa rõ loại tấm nền, ghi tình trạng mình biết. Gửi kèm ảnh cổng sạc, sạc và góc cấn. Bên em xem thông tin trước rồi trao đổi lịch kiểm. [Xem thêm cách gửi ảnh laptop bị sọc màn](/tin-tuc/ban-laptop-soc-man-hinh).\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "thu-mua-asus-tuf-rog-cu-go-vap",
+      "title": "Thu mua Asus TUF, ROG cũ ở Gò Vấp, gửi đúng GPU và sạc",
+      "description": "Bán Asus TUF hay ROG? Kiểm tra mã máy, GPU, sạc và lỗi khi chơi game trước khi hẹn thu mua ở Gò Vấp.",
+      "tags": [
+        "thu mua Asus TUF Gò Vấp",
+        "thu mua ROG cũ",
+        "bán laptop gaming Asus"
+      ],
+      "image": "/images/news/covers/laptop-asus-tuf-rog.jpg",
+      "imageAlt": "Laptop gaming kiểu Asus cùng bộ sạc đặt rời trên bàn",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "ma-tuf-rog",
+          "title": "Gom mã máy, GPU và bộ sạc"
+        },
+        {
+          "id": "tinh-trang-tai",
+          "title": "Ghi lỗi xuất hiện khi chạy game"
+        },
+        {
+          "id": "hen-go-vap",
+          "title": "Hỏi trước lịch kiểm ở Gò Vấp"
+        }
+      ],
+      "content": "Nếu muốn bán Asus TUF hay ROG ở Gò Vấp, gửi mã tem máy và ảnh card đồ họa Windows đang nhận. Hai máy có tên gần giống có thể đi cùng sạc và cấu hình khác nhau.\n\n## Gom mã máy, GPU và bộ sạc {#ma-tuf-rog}\n\nChụp model trên nhãn máy hoặc xem qua ứng dụng hỗ trợ đang có. Ghi CPU và GPU theo tên đầy đủ, kèm RAM, SSD. Chụp nhãn bộ sạc và đầu cắm, nói rõ nếu đang dùng sạc mua thay. Bên em dựa vào đó để chuẩn bị sạc kiểm phù hợp nếu cần.\n\n## Ghi lỗi xuất hiện khi chạy game {#tinh-trang-tai}\n\nMô tả máy chạy việc nhẹ bình thường hay mất hình lúc vào game. Nếu xảy ra khi đổi chế độ hiệu năng hoặc dùng pin, ghi lại hoàn cảnh. Với máy có nắp từng bung hoặc bị rơi, ảnh cạnh bản lề và khe thoát gió cũng giúp bên em xem trước.\n\n## Hỏi trước lịch kiểm ở Gò Vấp {#hen-go-vap}\n\nNhắn model, cấu hình hiện tại, tình trạng bàn phím và mức độ sử dụng để Luxthumua phản hồi giờ phù hợp tại Gò Vấp, TP.HCM. Kiểm thực tế trước khi chốt giá. [Xem hướng dẫn chung bán laptop gaming tại Sài Gòn](/tin-tuc/thu-mua-laptop-gaming-cu-sai-gon)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "thu-mua-lenovo-legion-cu-tphcm",
+      "title": "Bán Lenovo Legion cũ ở TP.HCM, chuẩn bị gì ngoài tên dòng?",
+      "description": "Gửi chính xác model Legion, CPU, GPU, cổng phía sau, bộ sạc và tình trạng màn trước khi hỏi thu mua ở TP.HCM.",
+      "tags": [
+        "thu mua Lenovo Legion TP.HCM",
+        "bán Legion 5 cũ",
+        "báo giá Legion Pro"
+      ],
+      "image": "/images/news/covers/laptop-legion.jpg",
+      "imageAlt": "Laptop gaming kiểu Lenovo Legion với cụm cổng phía sau",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "ma-legion",
+          "title": "Xem mã model, cấu hình và màn hình"
+        },
+        {
+          "id": "cong-phia-sau",
+          "title": "Thử các cổng anh chị thường dùng"
+        },
+        {
+          "id": "hen-legion",
+          "title": "Gửi tình trạng sử dụng ở TP.HCM"
+        }
+      ],
+      "content": "Anh chị muốn báo giá Lenovo Legion nên gửi tên phiên bản và mã máy. Những thông tin khác biệt như cổng phía sau, sạc và độ phân giải màn giúp kiểm đúng máy, nhất là máy từng sửa.\n\n## Xem mã model, cấu hình và màn hình {#ma-legion}\n\nLấy mã kiểu máy từ nhãn hoặc Lenovo Vantage. Gửi CPU, GPU, RAM và SSD hiện tại. Nếu biết màn gốc hay đã thay, ghi rõ kích thước, độ phân giải hoặc tần số quét hiển thị trong Windows. Chọn thông số máy đang dùng để bên em dễ đối chiếu. [Cách xem tài liệu theo model Lenovo](https://support.lenovo.com/lc/en/solutions/ht116756-how-to-check-your-product-or-model-specification)\n\n## Thử các cổng anh chị thường dùng {#cong-phia-sau}\n\nNếu cổng sạc lỏng hoặc HDMI chập chờn, nói đã thử dây và màn nào. Chụp phần cổng phía sau nếu dòng máy có bố trí ở đó. Kèm nhãn sạc để Luxthumua xem công suất và đầu cắm trước khi hẹn.\n\n## Gửi tình trạng sử dụng ở TP.HCM {#hen-legion}\n\nNhắn phường, giờ thuận tiện, Legion 5 hay dòng khác và lỗi thực tế. Nếu máy từng tự tắt khi chơi game, mô tả theo [hướng dẫn ghi lỗi laptop nóng tắt](/tin-tuc/ban-laptop-nong-tu-tat-khi-choi-game).\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "thu-mua-acer-nitro-cu-thu-duc",
+      "title": "Thu mua Acer Nitro cũ ở Thủ Đức, xem model và tình trạng quạt",
+      "description": "Bán Acer Nitro ở Thủ Đức? Gửi mã đầy đủ, GPU, sạc và video quạt kêu để hỏi khả năng thu trước khi hẹn kiểm.",
+      "tags": [
+        "thu mua Acer Nitro Thủ Đức",
+        "bán Nitro 5 cũ",
+        "báo giá laptop Acer"
+      ],
+      "image": "/images/news/covers/laptop-acer-nitro.jpg",
+      "imageAlt": "Laptop gaming kiểu Acer Nitro với bàn phím đèn đỏ",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "ma-nitro",
+          "title": "Đọc mã model trên tem hoặc trong Windows"
+        },
+        {
+          "id": "quat-acer",
+          "title": "Cho biết quạt kêu khi nào"
+        },
+        {
+          "id": "hen-thu-duc",
+          "title": "Trao đổi lịch theo khu Thủ Đức"
+        }
+      ],
+      "content": "Tên Nitro 5 vẫn cần kèm mã đầy đủ khi hỏi giá. Nếu quạt kêu, màn có vệt hoặc máy từng sửa, gửi các dấu hiệu đó cùng ảnh cấu hình để Luxthumua phản hồi sát hơn.\n\n## Đọc mã model trên tem hoặc trong Windows {#ma-nitro}\n\nGửi ảnh nhãn model ở đáy máy nếu còn rõ, rồi thêm CPU, GPU, RAM và SSD. Chụp nhãn sạc và phần vỏ cạnh quạt. Nếu máy đã đổi ổ hoặc bị lỗi một cổng, ghi cấu hình và tình trạng đang bàn giao.\n\n## Cho biết quạt kêu khi nào {#quat-acer}\n\nQuay một đoạn ngắn nếu tiếng quạt hay tiếng cạ xuất hiện khi mới bật, khi dùng nhẹ hoặc lúc chơi game. Báo nếu bàn phím nóng nhanh, máy có lúc sập nguồn hoặc đã vệ sinh gần đây. Dùng các quan sát có sẵn, nhất là khi lỗi khiến máy tắt liên tục.\n\n## Trao đổi lịch theo khu Thủ Đức {#hen-thu-duc}\n\nGửi tên phường và giờ có thể gặp để bên em xác nhận cách tiếp nhận. Giá sẽ được chốt theo cấu hình, phụ kiện và kết quả kiểm. Nếu chưa xác định được GPU, xem [cách gửi cấu hình laptop gaming](/tin-tuc/thu-mua-laptop-gaming-cu-sai-gon).\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-pin-chai-co-can-thay-pin",
+      "title": "Bán laptop pin chai có cần thay pin trước khi hỏi giá?",
+      "description": "Gửi thời lượng dùng pin và báo cáo pin Windows trước khi hỏi thu mua. Xem cách mô tả máy chỉ chạy khi cắm sạc.",
+      "tags": [
+        "bán laptop pin chai",
+        "hỏi giá laptop yếu pin",
+        "báo cáo pin Windows"
+      ],
+      "image": "/images/news/covers/laptop-pin-chai.jpg",
+      "imageAlt": "Laptop cùng sạc rời để minh họa việc kiểm tra tình trạng pin",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "thoi-luong-can-ghi",
+          "title": "Ghi mức pin và tác vụ hay dùng"
+        },
+        {
+          "id": "pin-phong-va-man-loi",
+          "title": "Báo riêng nếu thấy pin phồng"
+        },
+        {
+          "id": "gia-truoc-khi-thay",
+          "title": "Hỏi giá theo tình trạng hiện tại"
+        }
+      ],
+      "content": "Nếu đã định bán laptop pin yếu, hãy hỏi giá theo tình trạng đang có trước khi bỏ tiền thay. Anh chị có thể gửi mức pin, thời lượng dùng và dấu hiệu sập bất ngờ để Luxthumua xem trước.\n\n## Ghi mức pin và tác vụ hay dùng {#thoi-luong-can-ghi}\n\nNêu cách anh chị phát hiện pin yếu, chẳng hạn gõ văn bản chỉ dùng được khoảng nửa giờ hoặc rút sạc thì máy tắt ngay. Trên Windows, có thể chạy **powercfg /batteryreport** để mở báo cáo pin, chụp phần dung lượng thiết kế và dung lượng sạc đầy. Báo cáo là một nguồn để đối chiếu cùng hiện tượng thực tế. [Hướng dẫn chăm sóc pin của Microsoft](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows)\n\n## Báo riêng nếu thấy pin phồng {#pin-phong-va-man-loi}\n\nNếu vỏ đội lên, bàn rê bị nhô hoặc pin có dấu hiệu phồng, ngừng dùng và hỏi hướng dẫn của hãng trước khi mang đi. Gửi ảnh bên ngoài cùng model để Luxthumua xem có thể tiếp nhận theo cách nào. [Hướng dẫn về pin laptop của Dell](https://www.dell.com/support/contents/en-us/article/warranty/laptop-battery-warranty-support)\n\n## Hỏi giá theo tình trạng hiện tại {#gia-truoc-khi-thay}\n\nGửi model, tình trạng sạc và lỗi pin. Sau khi biết thông tin sơ bộ, anh chị có thể quyết định giữ nguyên hay hỏi thêm chi phí sửa nếu còn muốn dùng. [Xem bài tổng quan thu mua laptop hỏng](/tin-tuc/thu-mua-laptop-hong-gia-cao)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-mat-nguon-ha-noi",
+      "title": "Laptop mất nguồn ở Hà Nội, cần gửi gì để hỏi thu mua?",
+      "description": "Laptop bấm nguồn im lặng, đèn chớp hoặc có quạt mà không lên màn? Xem cách mô tả và hỏi Luxthumua khả năng tiếp nhận.",
+      "tags": [
+        "bán laptop mất nguồn Hà Nội",
+        "báo giá laptop không bật",
+        "thu mua laptop hỏng nguồn"
+      ],
+      "image": "/images/news/covers/laptop-mat-nguon.jpg",
+      "imageAlt": "Laptop màn hình đen và bộ sạc rời trên bàn",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "mo-ta-khi-bam-nguon",
+          "title": "Nói máy phản hồi thế nào"
+        },
+        {
+          "id": "anh-tem-va-sac",
+          "title": "Gửi mã máy và ảnh sạc đang có"
+        },
+        {
+          "id": "hen-kiem-mat-nguon",
+          "title": "Hỏi trước lịch kiểm tại Hà Nội"
+        }
+      ],
+      "content": "Khi hỏi thu laptop mất nguồn, hãy mô tả điều quan sát được. Bấm nút nguồn hoàn toàn im lặng và máy có đèn nhưng màn đen là hai tình trạng cần trao đổi riêng.\n\n## Nói máy phản hồi thế nào {#mo-ta-khi-bam-nguon}\n\nGhi đèn báo sạc có sáng hay chớp, quạt có quay, có tiếng bíp hay màn hiện logo rồi tắt. Nếu trước đây máy tắt đột ngột khi đang dùng, nêu tác vụ lúc đó và thời điểm xảy ra. Tận dụng ảnh hoặc video đã có để bên em thấy dấu hiệu.\n\n## Gửi mã máy và ảnh sạc đang có {#anh-tem-va-sac}\n\nChụp tem model, cổng sạc và bộ sạc nếu còn. Nếu từng kiểm hoặc sửa, ghi phần được báo lỗi và đã thay linh kiện gì. Với máy từng dính nước, báo rõ khi nhắn để thống nhất cách tiếp nhận và tránh thử sạc tiếp. Nêu thêm ổ lưu trữ có bán cùng hay anh chị muốn giữ. [Hướng dẫn hỏi bán laptop và giữ SSD](/tin-tuc/ban-laptop-cu-giu-lai-ssd-thu-duc)\n\n## Hỏi trước lịch kiểm tại Hà Nội {#hen-kiem-mat-nguon}\n\nLuxthumua xem hình và thông tin trước khi xác nhận có thể tiếp nhận ca này. Nếu hẹn tại cửa hàng, dùng khu vực **đường Tam Khương, Đống Đa, Hà Nội** để trao đổi lịch. Mức chốt phụ thuộc tình trạng sau kiểm.\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-gay-ban-le-go-vap",
+      "title": "Bán laptop gãy bản lề ở Gò Vấp, nên chụp phần nào?",
+      "description": "Chụp rõ khe vỏ, cạnh bản lề và màn hình của laptop bị gãy hoặc lỏng để hỏi giá trước khi mang máy đi.",
+      "tags": [
+        "bán laptop gãy bản lề Gò Vấp",
+        "thu mua laptop nứt vỏ",
+        "hỏi giá máy hỏng bản lề"
+      ],
+      "image": "/images/news/covers/laptop-gay-ban-le.jpg",
+      "imageAlt": "Vùng vỏ laptop bị nứt nhẹ ở cạnh bản lề",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "chup-goc-hien-tai",
+          "title": "Chụp cạnh bản lề và đường hở ở vỏ"
+        },
+        {
+          "id": "mo-ta-man-va-may",
+          "title": "Ghi màn hình vẫn sáng hay bị chập"
+        },
+        {
+          "id": "hoi-kiem-go-vap",
+          "title": "Hỏi trước cách mang máy qua Gò Vấp"
+        }
+      ],
+      "content": "Bản lề lỏng có thể đi cùng nứt vỏ, hở cạnh hoặc màn bị chập khi đổi góc. Khi muốn bán laptop, chụp hiện trạng ở góc máy đang mở và mô tả dấu hiệu để bên em biết chuẩn bị cách kiểm.\n\n## Chụp cạnh bản lề và đường hở ở vỏ {#chup-goc-hien-tai}\n\nChụp cả hai bản lề, mặt đáy sát bản lề và góc màn hình bên bị nứt. Nếu thấy vỏ đội hoặc bị kẹt khi mở, giữ máy ở tư thế đang ổn để chụp. Anh chị có thể dùng ảnh hoặc video từ lúc lỗi xuất hiện, thay vì cố gập mở lại để quay.\n\n## Ghi màn hình vẫn sáng hay bị chập {#mo-ta-man-va-may}\n\nNếu màn nháy khi thay góc hoặc camera mất kết nối, ghi rõ. Gửi model, cấu hình và việc máy từng ép lại vỏ hoặc sửa bản lề nếu biết. Mô tả phần còn dùng được như bàn phím, sạc và pin để bên em hình dung đúng toàn bộ tình trạng máy.\n\n## Hỏi trước cách mang máy qua Gò Vấp {#hoi-kiem-go-vap}\n\nCho Luxthumua biết máy có thể đóng nắp an toàn hay cần giữ nguyên góc. Bên em xác nhận có thể nhận kiểm và khung giờ phù hợp ở Gò Vấp, TP.HCM. [Xem cách mô tả laptop bị sọc màn](/tin-tuc/ban-laptop-soc-man-hinh)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-loi-ban-phim-tay-mo",
+      "title": "Bán laptop liệt phím ở Tây Mỗ, hỏi giá thế nào?",
+      "description": "Ghi các phím bị liệt, lỗi chỉ xảy ra trong một phần mềm hay toàn máy, và thông tin từng thay bàn phím trước khi hỏi giá.",
+      "tags": [
+        "bán laptop liệt phím Tây Mỗ",
+        "thu mua laptop hỏng bàn phím",
+        "hỏi giá laptop lỗi phím"
+      ],
+      "image": "/images/news/covers/laptop-loi-ban-phim.jpg",
+      "imageAlt": "Cận cảnh bàn phím laptop có vài phím đã mòn",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "thu-ban-phim-trong-notepad",
+          "title": "Thử vài phím bằng văn bản mẫu"
+        },
+        {
+          "id": "tung-do-chat-long",
+          "title": "Ghi rõ tiền sử thay phím hay dính nước"
+        },
+        {
+          "id": "hen-tay-mo",
+          "title": "Hỏi lịch theo khu Tây Mỗ"
+        }
+      ],
+      "content": "Nếu bàn phím laptop có vài phím liệt hoặc gõ lặp, gửi một đoạn thử ngắn sẽ rõ hơn câu “hỏng bàn phím”. Khách ở Tây Mỗ có thể hỏi khả năng thu trước khi hẹn.\n\n## Thử vài phím bằng văn bản mẫu {#thu-ban-phim-trong-notepad}\n\nNếu máy còn chạy, mở một ô văn bản trống và gõ thử các phím hay lỗi. Ghi phím bị liệt, tự lặp, kẹt hoặc chỉ gặp lỗi khi vào một ứng dụng. Dùng chữ mẫu để ảnh không chứa mật khẩu hay tin nhắn. Nếu bàn phím ngoài vẫn gõ được, nêu thông tin đó khi nhắn.\n\n## Ghi rõ tiền sử thay phím hay dính nước {#tung-do-chat-long}\n\nCho biết có phím bị rơi, từng thay bàn phím, đổ chất lỏng hay lỗi đi cùng bàn rê. Gửi thêm model, ảnh toàn bộ mặt phím và ảnh tem máy. Bên em sẽ đối chiếu tình trạng khi kiểm, gồm cả các phần khác của laptop.\n\n## Hỏi lịch theo khu Tây Mỗ {#hen-tay-mo}\n\nGửi giờ tiện trao đổi và phường để Luxthumua phản hồi cách tiếp nhận. Nếu muốn mang máy đến điểm Hà Nội, hỏi lịch ở **đường Tam Khương, Đống Đa, Hà Nội**. [Xem cách chuẩn bị ảnh cấu hình laptop](/tin-tuc/chup-anh-cau-hinh-laptop-bao-gia)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-soc-man-hinh",
+      "title": "Laptop sọc màn hình, gửi ảnh nào để hỏi giá thu mua?",
+      "description": "Ghi màu, vị trí và thời điểm màn hình sọc. Nếu đã thử màn rời, mô tả kết quả để Luxthumua xem xét trước khi hẹn.",
+      "tags": [
+        "bán laptop sọc màn hình",
+        "thu mua laptop lỗi hiển thị",
+        "báo lỗi màn laptop cũ"
+      ],
+      "image": "/images/news/covers/laptop-soc-man-hinh.jpg",
+      "imageAlt": "Laptop bật màn hình với một vệt sọc dọc màu hồng",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "anh-nen-sang",
+          "title": "Chụp màn ở nền dễ thấy lỗi"
+        },
+        {
+          "id": "man-roi-va-goc-mo",
+          "title": "Ghi kết quả thử màn rời nếu đã có"
+        },
+        {
+          "id": "hoi-gia-truoc-khi-sua",
+          "title": "Hỏi giá trước khi quyết định sửa"
+        }
+      ],
+      "content": "Một sọc luôn hiện và vệt chỉ xuất hiện lúc vừa bật máy là hai mô tả khác nhau. Nếu định bán laptop lỗi màn hình, gửi ảnh lúc dấu hiệu xuất hiện và cho biết các phần máy còn dùng được.\n\n## Chụp màn ở nền dễ thấy lỗi {#anh-nen-sang}\n\nMở nền đơn sáng hoặc tối khi máy đang ở trạng thái làm việc bình thường rồi dùng điện thoại chụp. Ghi sọc ngang hay dọc, xuất hiện từ logo khởi động hoặc chỉ sau khi vào một ứng dụng. Nếu lỗi lúc có lúc không, quay ngắn trong lúc lỗi xảy ra.\n\n## Ghi kết quả thử màn rời nếu đã có {#man-roi-va-goc-mo}\n\nNếu từng cắm màn rời, cho biết màn ngoài hiển thị bình thường hay cũng bị lỗi. Nêu việc màn laptop thay đổi khi mở nắp và máy từng rơi, nứt vỏ hay thay màn. Các dấu hiệu này giúp chọn cách kiểm khi gặp, còn kết luận về linh kiện cần kiểm trực tiếp.\n\n## Hỏi giá trước khi quyết định sửa {#hoi-gia-truoc-khi-sua}\n\nGửi kèm mã máy, ảnh cấu hình, sạc và ảnh lỗi. Nếu đang phân vân thay màn để bán, có thể hỏi giá theo hiện trạng rồi đối chiếu chi phí thay nếu còn muốn sửa. [Xem bài thu mua laptop hỏng](/tin-tuc/thu-mua-laptop-hong-gia-cao)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-thieu-sac-can-mang-gi",
+      "title": "Bán laptop thiếu sạc, cần chuẩn bị gì để hẹn kiểm?",
+      "description": "Thiếu sạc laptop? Gửi mã model và ảnh cổng sạc để xác nhận cách thử máy trước khi sang điểm tiếp nhận.",
+      "tags": [
+        "bán laptop thiếu sạc",
+        "laptop mất sạc hỏi giá",
+        "kiểm cổng sạc laptop cũ"
+      ],
+      "image": "/images/news/covers/laptop-thieu-sac.jpg",
+      "imageAlt": "Cận cảnh cổng laptop với hai đầu dây sạc rời để đối chiếu",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "ma-may-va-cong-sac",
+          "title": "Chụp mã model và cổng sạc đang dùng"
+        },
+        {
+          "id": "may-con-pin",
+          "title": "Cho biết máy còn pin để kiểm tra hay đã cạn"
+        },
+        {
+          "id": "hen-kiem-thieu-sac",
+          "title": "Chốt trước phụ kiện dùng để kiểm"
+        }
+      ],
+      "content": "Nếu thất lạc sạc, anh chị có thể nói ngay khi hỏi giá để bên em chuẩn bị phương án kiểm máy. Cách thuận tiện nhất là gửi mã máy và ảnh cổng sạc trước khi hẹn.\n\n## Chụp mã model và cổng sạc đang dùng {#ma-may-va-cong-sac}\n\nMột số laptop nhận USB-C, số khác dùng đầu tròn hoặc cổng riêng. Cùng có cổng USB-C vẫn cần kiểm tài liệu của model để biết cổng nào nhận nguồn và công suất phù hợp. Chụp rõ cạnh máy cùng nhãn model. Nếu còn ảnh cục sạc cũ, gửi ảnh nhãn để đối chiếu.\n\n## Cho biết máy còn pin để kiểm tra hay đã cạn {#may-con-pin}\n\nNếu còn pin, gửi ảnh cấu hình và lỗi đang thấy. Nếu máy đã cạn pin, nêu lần gần nhất máy bật được và tình trạng cổng. Dùng sạc phù hợp theo hướng dẫn hãng khi cần thử, hoặc thống nhất để bên em chuẩn bị sạc kiểm. [Ví dụ cách tra yêu cầu nguồn trên Microsoft Surface](https://support.microsoft.com/en-us/surface/battery/surface-charging-requirements-and-power-supplies)\n\n## Chốt trước phụ kiện dùng để kiểm {#hen-kiem-thieu-sac}\n\nLuxthumua sẽ xác nhận có sẵn cách thử phù hợp với model hay cần anh chị mang bộ sạc đang mượn. Nếu có một bộ sạc thay được bán kèm, báo rõ nhãn và tình trạng. Anh chị ở Ninh Bình có thể gửi tên xã hoặc phường để hỏi phương án giao nhận trước khi sắp xếp đi. [Xem hướng dẫn hỏi thu laptop mất nguồn](/tin-tuc/ban-laptop-mat-nguon-ha-noi)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-wifi-chap-chon-ha-noi",
+      "title": "Bán laptop Wi-Fi chập chờn ở Hà Nội, ghi lỗi ra sao?",
+      "description": "Mô tả laptop mất Wi-Fi, chỉ chập chờn ở một mạng hoặc dùng bộ thu ngoài để hỏi giá trước khi kiểm máy tại Hà Nội.",
+      "tags": [
+        "bán laptop lỗi Wi-Fi",
+        "thu mua laptop mất WiFi Hà Nội",
+        "laptop Wi-Fi chập chờn"
+      ],
+      "image": "/images/news/covers/laptop-wifi-chap-chon.jpg",
+      "imageAlt": "Laptop và bộ phát mạng ở một góc làm việc tại nhà",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "mang-nao-bi-loi",
+          "title": "Ghi mạng và hoàn cảnh bị rớt"
+        },
+        {
+          "id": "wifi-roi-va-bluetooth",
+          "title": "Nói rõ nếu dùng bộ thu Wi-Fi rời"
+        },
+        {
+          "id": "hen-kiem-wifi",
+          "title": "Hỏi trước cách kiểm ở Hà Nội"
+        }
+      ],
+      "content": "Nếu laptop bắt Wi-Fi lúc có lúc không, nói rõ lỗi xảy ra ở một mạng hay ở nhiều nơi. Đây là chi tiết giúp bên em chuẩn bị cách kiểm kết nối khi hẹn.\n\n## Ghi mạng và hoàn cảnh bị rớt {#mang-nao-bi-loi}\n\nNêu máy mất mạng ở xa bộ phát, sau khi gập mở máy, hoặc vừa bật lên đã không thấy biểu tượng Wi-Fi. Nếu điện thoại cùng vị trí vẫn bắt tốt hoặc máy đã thử mạng khác, ghi kết quả quan sát. Dùng tên mô tả chung như “mạng nhà” thay cho thông tin đăng nhập.\n\n## Nói rõ nếu dùng bộ thu Wi-Fi rời {#wifi-roi-va-bluetooth}\n\nCho biết có dùng USB Wi-Fi thay thế và anh chị định giữ hay bán kèm. Ghi thêm tình trạng Bluetooth và cổng mạng có dây nếu từng thử. Nếu máy đã thay card mạng hoặc thay màn, nói những gì biết để bên em đối chiếu.\n\n## Hỏi trước cách kiểm ở Hà Nội {#hen-kiem-wifi}\n\nGửi mã model, phiên bản Windows, tình trạng pin và lỗi kết nối. Luxthumua sẽ phản hồi việc nhận kiểm theo tình trạng. Anh chị có thể hỏi khung giờ tại **đường Tam Khương, Đống Đa, Hà Nội**. [Xem cách gửi ảnh cấu hình an toàn](/tin-tuc/chup-anh-cau-hinh-laptop-bao-gia)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-nong-tu-tat-khi-choi-game",
+      "title": "Laptop nóng rồi tự tắt khi chơi game có hỏi thu được không?",
+      "description": "Ghi thời điểm máy nóng tắt, bộ sạc, tác vụ và các lần vệ sinh hoặc sửa trước khi nhờ Luxthumua kiểm tra.",
+      "tags": [
+        "bán laptop gaming hay tắt",
+        "thu mua laptop nóng quá",
+        "laptop tự tắt khi chơi game"
+      ],
+      "image": "/images/news/covers/laptop-nong-tat.jpg",
+      "imageAlt": "Cụm khe tản nhiệt phía sau laptop gaming trên mặt bàn",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "loi-gay-ra-khi-nao",
+          "title": "Mô tả lần lỗi gần nhất"
+        },
+        {
+          "id": "lich-su-ve-sinh",
+          "title": "Ghi lần vệ sinh hoặc thay linh kiện nếu biết"
+        },
+        {
+          "id": "hen-thu-may-nong",
+          "title": "Chốt điều kiện thử trước khi hẹn"
+        }
+      ],
+      "content": "Nếu laptop gaming tự tắt sau một lúc chơi, anh chị có thể hỏi trước khả năng thu. Sáu chi tiết hữu ích là model, GPU, tác vụ, thời gian trước khi tắt, nguồn điện đang dùng và lần sửa gần nhất.\n\n## Mô tả lần lỗi gần nhất {#loi-gay-ra-khi-nao}\n\nVí dụ máy tắt sau khoảng mười phút chơi, quạt tăng tiếng trước đó, rồi phải chờ một lúc mới bật lại. Ghi máy có gặp khi cắm sạc hay chỉ lúc dùng pin, và sạc có phải bộ thường dùng không. Nếu chỉ một trò chơi bị lỗi, nói rõ để bên em chọn cách kiểm phù hợp.\n\n## Ghi lần vệ sinh hoặc thay linh kiện nếu biết {#lich-su-ve-sinh}\n\nNếu máy từng vệ sinh, thay quạt, pin hoặc bộ sạc, ghi phần đã làm. Nếu máy đang tắt lặp lại, ưu tiên gửi ảnh và quan sát có sẵn để hỏi trước. Kiểm tra nguyên nhân thực tế cần xem máy và điều kiện sử dụng.\n\n## Chốt điều kiện thử trước khi hẹn {#hen-thu-may-nong}\n\nGửi model và ảnh cấu hình, nêu máy còn dùng việc nhẹ được hay không. Luxthumua sẽ phản hồi khả năng tiếp nhận và phương án thử. [Xem cách đọc GPU và hỏi giá laptop gaming](/tin-tuc/thu-mua-laptop-gaming-cu-sai-gon)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "thanh-ly-laptop-van-phong-theo-lo-ha-noi",
+      "title": "Thanh lý laptop văn phòng theo lô ở Hà Nội, lập danh sách gì?",
+      "description": "Cách gom laptop theo model, cấu hình, sạc và tình trạng để hỏi Luxthumua lịch kiểm lô thiết bị văn phòng tại Hà Nội.",
+      "tags": [
+        "thanh lý laptop theo lô Hà Nội",
+        "thu mua laptop doanh nghiệp",
+        "lập danh sách laptop thanh lý"
+      ],
+      "image": "/images/news/covers/laptop-thanh-ly-theo-lo.jpg",
+      "imageAlt": "Một nhóm laptop văn phòng cùng các bộ sạc được để riêng",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "danh-sach-theo-nhom",
+          "title": "Gom máy giống nhau thành một dòng"
+        },
+        {
+          "id": "thong-tin-ban-giao",
+          "title": "Chốt người phụ trách tài sản và ổ lưu trữ"
+        },
+        {
+          "id": "hen-kiem-lo",
+          "title": "Gửi số lượng và lịch kiểm ở Hà Nội"
+        }
+      ],
+      "content": "Nếu văn phòng sắp thay nhiều laptop, lập danh sách theo nhóm máy để Luxthumua xem khả năng nhận lô. Nhóm rõ cấu hình và lỗi giúp buổi kiểm đỡ phải mở từng máy ngay từ bước hỏi giá.\n\n## Gom máy giống nhau thành một dòng {#danh-sach-theo-nhom}\n\nGhi model, CPU, RAM, SSD, số lượng và số sạc đi kèm. Tách máy chạy tốt với máy thiếu sạc, hỏng phím hay không lên nguồn. Ví dụ ghi “ThinkPad T14 Gen 2, 16 GB RAM, SSD 512 GB, sáu máy, năm sạc, một máy lỗi bàn phím”. Gửi ảnh đại diện mỗi nhóm và chú thích chiếc khác cấu hình.\n\n## Chốt người phụ trách tài sản và ổ lưu trữ {#thong-tin-ban-giao}\n\nGhi nhóm giữ lại ổ, nhóm còn quản lý công ty và nhóm đã được đơn vị sở hữu cho phép bàn giao. Nếu cần biên bản, trao đổi trước thông tin cần có và ai sẽ đối chiếu. Dùng mã theo danh sách của đơn vị, che thông tin nội bộ trong ảnh gửi ban đầu. [Xem cách xử lý laptop còn quản lý công ty](/tin-tuc/ban-laptop-con-quan-ly-cong-ty)\n\n## Gửi số lượng và lịch kiểm ở Hà Nội {#hen-kiem-lo}\n\nNhắn khu vực, giờ có thể kiểm và số lượng để bên em xác nhận cách tiếp nhận. Với một lô lớn hoặc nhiều cấu hình, thống nhất sẽ kiểm theo từng nhóm hay từng máy. Kết quả kiểm thực tế là cơ sở chốt danh sách và giá.\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-con-quan-ly-cong-ty",
+      "title": "Laptop còn yêu cầu đăng nhập công ty, chuẩn bị gì trước khi bán?",
+      "description": "Khi laptop vẫn yêu cầu tài khoản tổ chức sau khi thiết lập, liên hệ đơn vị sở hữu xác nhận quyền bàn giao và phối hợp gỡ quản lý.",
+      "tags": [
+        "bán laptop công ty cũ",
+        "laptop còn quản lý tổ chức",
+        "laptop Windows Autopilot thanh lý"
+      ],
+      "image": "/images/news/covers/laptop-quan-ly-cong-ty.jpg",
+      "imageAlt": "Laptop công việc trên bàn với thẻ văn phòng và màn thiết lập",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "kiem-quyen-ban",
+          "title": "Kiểm tra đơn vị nào có quyền bàn giao"
+        },
+        {
+          "id": "go-quan-ly-boi-it",
+          "title": "Nhờ IT xử lý đăng ký quản lý còn sót"
+        },
+        {
+          "id": "hoi-truoc-khi-hen",
+          "title": "Trao đổi rõ tình trạng trước khi hẹn kiểm"
+        }
+      ],
+      "content": "Laptop đã thanh lý đôi khi vẫn hiện tên tổ chức và yêu cầu tài khoản công ty ở màn thiết lập. Anh chị nên báo tình trạng này khi hỏi giá và nhờ đơn vị quản lý xác nhận cách bàn giao.\n\n## Kiểm tra đơn vị nào có quyền bàn giao {#kiem-quyen-ban}\n\nChuẩn bị thông tin về việc đơn vị sở hữu đã duyệt thanh lý hoặc chuyển quyền sử dụng. Nếu máy còn tem tài sản, dùng mã đó để bộ phận IT đối chiếu với hồ sơ. Anh chị có thể chụp thông báo thiết lập và che tên người dùng, email hoặc mã nội bộ trước khi gửi bên thu mua.\n\n## Nhờ IT xử lý đăng ký quản lý còn sót {#go-quan-ly-boi-it}\n\nWindows Autopilot có thể gắn thiết bị với tổ chức. Việc đặt lại Windows và việc gỡ đăng ký quản lý là các bước riêng. Nhờ bộ phận IT hoặc quản trị viên của tổ chức xác nhận tình trạng đăng ký và xử lý trên tài khoản có quyền. [Tài liệu quản lý đăng ký Autopilot của Microsoft](https://learn.microsoft.com/en-us/autopilot/registration-overview)\n\n## Trao đổi rõ tình trạng trước khi hẹn kiểm {#hoi-truoc-khi-hen}\n\nGửi model, cấu hình, thông tin đã duyệt bàn giao và tiến độ xử lý quản lý thiết bị. Luxthumua sẽ xác nhận điều kiện có thể kiểm hoặc tiếp nhận. Nếu bán nhiều máy cùng lúc, [chuẩn bị danh sách cho lô laptop văn phòng](/tin-tuc/thanh-ly-laptop-van-phong-theo-lo-ha-noi).\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-da-nang-ram-ssd-hoi-gia",
+      "title": "Laptop đã nâng RAM hoặc SSD, báo cấu hình nào khi bán?",
+      "description": "Ghi RAM và SSD đang lắp, những món định bàn giao và cấu hình gốc nếu còn nhớ để hỏi báo giá đúng máy.",
+      "tags": [
+        "bán laptop đã nâng RAM",
+        "bán laptop đã thay SSD",
+        "báo cấu hình laptop cũ"
+      ],
+      "image": "/images/news/covers/laptop-nang-ram-ssd.jpg",
+      "imageAlt": "Laptop đặt cạnh thanh RAM và một ổ SSD rời",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "cau-hinh-hien-tai",
+          "title": "Xem RAM và ổ Windows đang nhận"
+        },
+        {
+          "id": "co-ban-kem-hay-giu",
+          "title": "Ghi rõ món muốn giữ lại"
+        },
+        {
+          "id": "thong-tin-truoc-khi-hen",
+          "title": "Chuẩn bị ảnh và ghi thời gian có thể hẹn"
+        }
+      ],
+      "content": "Khi hỏi thu laptop từng nâng cấp, ghi cấu hình đang lắp và định bán cùng máy. Thông số trên tem, hộp hoặc đơn mua giúp nhận diện đời máy, còn thông tin hiện tại phản ánh đúng những gì anh chị bàn giao.\n\n## Xem RAM và ổ Windows đang nhận {#cau-hinh-hien-tai}\n\nTrong Windows, xem lượng RAM ở **Cài đặt → Hệ thống → Giới thiệu**. Nếu máy có nhiều ổ, mở Trình quản lý Tác vụ, xem phần Hiệu năng để ghi từng ổ và dung lượng đang hiển thị. Chụp các thông tin cần thiết và ghi lại model máy. Nếu biết loại SSD đang lắp, gửi tên theo ảnh hoặc hóa đơn linh kiện.\n\n## Ghi rõ món muốn giữ lại {#co-ban-kem-hay-giu}\n\nNếu định giữ SSD mới và lắp lại ổ cũ trước khi bán, ghi cấu hình sẽ giao cho bên em. Ví dụ “máy đang chạy SSD 1 TB, bán kèm SSD 256 GB, giữ ổ 1 TB”. Bên em sẽ tính theo cấu hình bàn giao sau khi kiểm máy. [Xem cách hỏi bán laptop nhưng giữ SSD](/tin-tuc/ban-laptop-cu-giu-lai-ssd-thu-duc)\n\n## Chuẩn bị ảnh và ghi thời gian có thể hẹn {#thong-tin-truoc-khi-hen}\n\nGửi kèm sạc, tình trạng pin và các lỗi còn gặp sau nâng cấp. Nếu anh chị chưa chắc thông tin dung lượng, gửi ảnh đã che dữ liệu riêng để bên em trao đổi cách xác nhận.\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "chup-anh-cau-hinh-laptop-bao-gia",
+      "title": "Chụp ảnh cấu hình laptop để hỏi giá mà tránh lộ dữ liệu",
+      "description": "Một bộ ảnh báo giá laptop nên cho thấy model, CPU, RAM, ổ cứng và lỗi đang có, đồng thời che thông tin riêng.",
+      "tags": [
+        "chụp ảnh cấu hình laptop",
+        "gửi ảnh hỏi giá laptop cũ",
+        "che dữ liệu khi bán laptop"
+      ],
+      "image": "/images/news/covers/laptop-anh-cau-hinh.jpg",
+      "imageAlt": "Laptop và điện thoại trên bàn dùng để minh họa việc gửi ảnh cấu hình",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "bo-anh-ba-phan",
+          "title": "Gom ảnh tên máy, cấu hình và vết lỗi"
+        },
+        {
+          "id": "che-thong-tin-can-thiet",
+          "title": "Cắt hoặc che phần không liên quan"
+        },
+        {
+          "id": "nhan-tin-tu-mot-lan",
+          "title": "Gửi ảnh kèm lời mô tả ngắn"
+        }
+      ],
+      "content": "Một bộ ảnh hỏi giá laptop nên giúp người xem nhận diện máy, thấy cấu hình và hiểu tình trạng. Anh chị có thể chụp từng màn hình cần thiết rồi che thông tin cá nhân trước khi nhắn.\n\n## Gom ảnh tên máy, cấu hình và vết lỗi {#bo-anh-ba-phan}\n\nChụp model ở nhãn đáy hoặc màn hình thông tin hệ thống, một ảnh có CPU và RAM và thêm dung lượng ổ đang dùng. Với laptop gaming, gửi tên GPU. Cuối cùng chụp màn hình đang sáng, hai cạnh và chỗ móp hoặc nứt dễ thấy. [Cách xem thông tin hệ thống bằng DxDiag](https://support.microsoft.com/en-us/windows/hardware/display-graphics/which-version-of-directx-is-on-your-pc)\n\n## Cắt hoặc che phần không liên quan {#che-thong-tin-can-thiet}\n\nKiểm tra ảnh có hiện số sê-ri, tên thiết bị, tên người dùng, khóa sản phẩm, dữ liệu công việc hay thông báo riêng tư. Dùng ảnh đã cắt hoặc điểm che kín trước khi gửi. Nếu nhãn có mã tài sản của công ty, chụp riêng phần model để hỏi ban đầu.\n\n## Gửi ảnh kèm lời mô tả ngắn {#nhan-tin-tu-mot-lan}\n\nNhắn tên máy, sạc đang có, lỗi chính, khu vực và giờ tiện trao đổi. Nếu máy đã sửa, ghi phần đã thay nếu biết. Anh chị có thể tham khảo [mẫu gửi cấu hình laptop tại Hà Nội](/tin-tuc/ban-laptop-cu-ha-noi-gui-cau-hinh).\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "thu-mua-surface-pro-cu-thieu-ban-phim",
+      "title": "Bán Surface Pro cũ thiếu bàn phím hoặc bút, hỏi giá thế nào?",
+      "description": "Gửi đúng đời Surface Pro, cấu hình, bàn phím hoặc bút đi kèm và ảnh chân đế để Luxthumua báo giá theo bộ bàn giao.",
+      "tags": [
+        "thu mua Surface Pro cũ",
+        "bán Surface thiếu bàn phím",
+        "báo giá Surface Pro thiếu bút"
+      ],
+      "image": "/images/news/covers/laptop-surface-pro.jpg",
+      "imageAlt": "Máy kiểu Surface Pro có chân đế và bàn phím rời",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "xem-doi-surface",
+          "title": "Xác định đời Surface Pro trước khi hỏi"
+        },
+        {
+          "id": "tach-phu-kien",
+          "title": "Ghi rõ phụ kiện rời nào còn"
+        },
+        {
+          "id": "hen-kiem-surface",
+          "title": "Gửi ảnh chân đế và cạnh màn"
+        }
+      ],
+      "content": "Nếu chỉ còn thân Surface Pro và sạc, mô tả đúng bộ muốn bán. Đời máy, tình trạng chân đế, màn cảm ứng và việc có bàn phím, bút đi kèm đều giúp bên em chuẩn bị cách kiểm.\n\n## Xác định đời Surface Pro trước khi hỏi {#xem-doi-surface}\n\nMở ứng dụng **Surface** nếu có hoặc xem model trong thông tin hệ thống. Gửi đời máy, bộ xử lý, RAM và dung lượng ổ đang dùng. Nếu Surface không lên nguồn, chụp mặt sau, phần dưới chân đế và cổng sạc có thể nhìn thấy. [Cách xem model Surface theo Microsoft](https://support.microsoft.com/en-us/surface/models/find-out-which-surface-model-you-have)\n\n## Ghi rõ phụ kiện rời nào còn {#tach-phu-kien}\n\nTách thân máy, bàn phím rời, bút và sạc thành từng mục. Nếu có bàn phím nhưng chập chờn, mô tả máy có nhận phụ kiện hay bị ngắt khi đổi góc. Nếu không còn bút, anh chị vẫn có thể báo tình trạng cảm ứng khi thử bằng tay.\n\n## Gửi ảnh chân đế và cạnh màn {#hen-kiem-surface}\n\nChụp góc chân đế, mép màn và cổng đang dùng để sạc. Bên em xem rõ bộ thiết bị trước khi xác nhận lịch, cách kiểm và giá sơ bộ. [Dịch vụ thu mua Surface](/dich-vu/thu-mua-surface) · [Xem hướng dẫn hỏi thu laptop thiếu sạc](/tin-tuc/ban-laptop-thieu-sac-can-mang-gi)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-laptop-cam-ung-xoay-gap-yoga-x360",
+      "title": "Bán laptop cảm ứng xoay gập Yoga, x360 cần thử gì?",
+      "description": "Kiểm tra cảm ứng, bản lề xoay, nhận bút và sạc trước khi hỏi giá bán Lenovo Yoga hoặc HP x360 cũ.",
+      "tags": [
+        "bán laptop cảm ứng xoay gập",
+        "thu mua Lenovo Yoga cũ",
+        "thu mua HP x360"
+      ],
+      "image": "/images/news/covers/laptop-yoga-x360.jpg",
+      "imageAlt": "Laptop cảm ứng xoay gập đang đặt ở tư thế chữ V cùng bút",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "kiem-cam-ung",
+          "title": "Thử vuốt mép và giữa màn hình"
+        },
+        {
+          "id": "ban-le-va-xoay",
+          "title": "Ghi hiện tượng khi đổi tư thế"
+        },
+        {
+          "id": "gui-thong-tin-xoay-gap",
+          "title": "Hỏi khả năng thu theo cả cụm màn và thân máy"
+        }
+      ],
+      "content": "Với laptop xoay gập như Yoga và x360, ảnh máy mở như laptop thường chỉ cho thấy một phần tình trạng. Nếu các chế độ còn hoạt động ổn, gửi thêm ảnh tư thế đã gập và thử một lượt cảm ứng.\n\n## Thử vuốt mép và giữa màn hình {#kiem-cam-ung}\n\nMở một trang ghi chú hoặc trang trống để thao tác thử ở bốn góc và giữa màn. Nếu còn bút, thử viết một nét và ghi rõ có bán kèm bút không. Gửi tên model đầy đủ vì mỗi dòng có các tùy chọn màn và phụ kiện khác nhau.\n\n## Ghi hiện tượng khi đổi tư thế {#ban-le-va-xoay}\n\nNếu bản lề từng sửa, màn mất hình lúc xoay hoặc máy không đổi hướng màn như trước, ghi dấu hiệu và điều kiện xảy ra. Chụp góc ở tư thế ổn định. Khi thấy vỏ tách, giữ nguyên góc để chụp và trao đổi trước. [Xem cách hỏi thu máy gãy bản lề](/tin-tuc/ban-laptop-gay-ban-le-go-vap)\n\n## Hỏi khả năng thu theo cả cụm màn và thân máy {#gui-thong-tin-xoay-gap}\n\nGửi model, CPU, RAM, SSD, ảnh sạc cùng kết quả thử cảm ứng. Luxthumua sẽ xác nhận khả năng tiếp nhận và các phần cần kiểm khi hẹn. Nếu máy dùng phụ kiện mua thay, ghi riêng để đối chiếu.\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "ban-macbook-air-intel-2020-cu-ha-noi",
+      "title": "Bán MacBook Air Intel cũ ở Hà Nội, phân biệt đời 2020",
+      "description": "MacBook Air 2020 có cả bản Intel và M1. Gửi tên bộ xử lý, cấu hình và chu kỳ pin trước khi hẹn hỏi giá ở Hà Nội.",
+      "tags": [
+        "bán MacBook Air Intel Hà Nội",
+        "thu mua MacBook Air Intel 2020",
+        "phân biệt MacBook Air Intel M1"
+      ],
+      "image": "/images/news/covers/laptop-macbook-air-intel.jpg",
+      "imageAlt": "MacBook Air dáng cũ màu bạc mở trên bàn cùng dây sạc",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "xem-chip-hay-bo-xu-ly",
+          "title": "Đọc mục Chip hoặc Bộ xử lý"
+        },
+        {
+          "id": "kiem-pin-va-phim",
+          "title": "Cho biết pin và bàn phím còn dùng ra sao"
+        },
+        {
+          "id": "hen-kiem-air-intel",
+          "title": "Gửi thông tin để hẹn ở Hà Nội"
+        }
+      ],
+      "content": "Nếu chỉ ghi “MacBook Air 2020”, người nhận vẫn cần hỏi thêm máy dùng Intel hay Apple M1. Anh chị có thể xem trong macOS và gửi đúng thông tin để Luxthumua xem giá theo đời máy.\n\n## Đọc mục Chip hoặc Bộ xử lý {#xem-chip-hay-bo-xu-ly}\n\nMở **Apple → Giới thiệu về máy Mac này**. Chụp tên model và phần ghi chip Apple hoặc bộ xử lý Intel. Kèm bộ nhớ, dung lượng ổ, kích thước màn và tình trạng sạc. Nếu máy không mở được, chụp mã model trên vỏ nếu đọc được rồi cho biết lỗi đang gặp. [Cách nhận diện MacBook Air theo Apple](https://support.apple.com/en-au/102869)\n\n## Cho biết pin và bàn phím còn dùng ra sao {#kiem-pin-va-phim}\n\nGửi số chu kỳ pin trong mục Nguồn của Thông tin hệ thống nếu máy đang chạy. Ghi nếu phím khó nhấn, màn có đốm, đã thay pin hoặc bộ sạc bị thiếu. Anh chị có thể che số sê-ri trong ảnh gửi hỏi giá.\n\n## Gửi thông tin để hẹn ở Hà Nội {#hen-kiem-air-intel}\n\nBên em xem đời máy và hiện trạng để phản hồi khả năng kiểm tại **đường Tam Khương, Đống Đa, Hà Nội**. Nếu thông tin hiển thị chip Apple, xem [cách hỏi giá MacBook Air M1, M2](/tin-tuc/thu-mua-macbook-air-m1-m2-ha-noi).\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
+      "slug": "hen-thu-mua-laptop-tai-nha-sai-gon",
+      "title": "Hẹn thu mua laptop tại nhà ở Sài Gòn, chuẩn bị gì trước?",
+      "description": "Gửi cấu hình, vị trí, tình trạng và khung giờ để hỏi Luxthumua khả năng kiểm laptop tận nơi tại Sài Gòn.",
+      "tags": [
+        "thu mua laptop tận nơi Sài Gòn",
+        "hẹn bán laptop tại nhà",
+        "kiểm laptop tại nhà TP.HCM"
+      ],
+      "image": "/images/news/covers/laptop-hen-kiem-tai-nha.jpg",
+      "imageAlt": "Laptop và sạc đặt sẵn trên bàn tại nhà để chờ kiểm tra",
+      "category": "Tin tức",
+      "author": "Luxthumua",
+      "publishDate": "2026-12-10",
+      "toc": [
+        {
+          "id": "nhan-lich-va-khu-vuc",
+          "title": "Gửi vị trí khu vực và giờ hẹn"
+        },
+        {
+          "id": "chuan-bi-may-va-sac",
+          "title": "Để sẵn những thiết bị định bán"
+        },
+        {
+          "id": "truoc-khi-ban-giao",
+          "title": "Thống nhất phạm vi kiểm và bàn giao"
+        }
+      ],
+      "content": "Nếu khó mang laptop ra ngoài, anh chị có thể hỏi lịch kiểm tại nhà theo khu vực Sài Gòn. Gửi thông tin máy và các khung giờ có thể gặp để bên em xác nhận còn lịch phù hợp hay cần hẹn tại điểm tiếp nhận.\n\n## Gửi vị trí khu vực và giờ hẹn {#nhan-lich-va-khu-vuc}\n\nNhắn phường, khoảng giờ thuận tiện và có bao nhiêu laptop. Với căn hộ hoặc văn phòng, cho biết cần đăng ký khách hay có giới hạn giờ vào. Anh chị có thể trao đổi địa chỉ cụ thể sau khi thống nhất lịch qua kênh liên hệ của Luxthumua.\n\n## Để sẵn những thiết bị định bán {#chuan-bi-may-va-sac}\n\nChuẩn bị laptop, sạc, ảnh cấu hình và sẵn phần mô tả lỗi. Nói trước nếu máy cạn pin, thiếu sạc hoặc anh chị giữ lại ổ để bên em sắp xếp cách kiểm. Nếu có thể, sao lưu tệp cần giữ trước buổi hẹn. [Xem cách chuẩn bị khi laptop thiếu sạc](/tin-tuc/ban-laptop-thieu-sac-can-mang-gi)\n\n## Thống nhất phạm vi kiểm và bàn giao {#truoc-khi-ban-giao}\n\nHỏi bên em cách xác nhận giá sau kiểm, những món đi cùng và cách xử lý khi chưa đồng ý bán. Hai bên thống nhất rồi anh chị mới xử lý tài khoản hoặc dữ liệu để bàn giao. [Thông tin dịch vụ thu mua laptop](/thu-mua-laptop)\n\n[Gửi thông tin laptop để hỏi báo giá](/#contact-form)"
+    },
+    {
       "slug": "ban-iphone-cu-thieu-hop-hoa-don-go-vap",
       "title": "Bán iPhone cũ thiếu hộp hoặc hóa đơn ở Gò Vấp",
       "description": "Mất hộp, thiếu hóa đơn hoặc sạc iPhone? Xem nên gửi thông tin gì để Luxthumua xem xét báo giá trước khi hẹn ở Gò Vấp.",
