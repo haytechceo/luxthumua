@@ -67,6 +67,7 @@ export interface DetailService {
   metaTitle: string
   metaDescription: string
   keywords: string[]
+  relatedArticleSlugs?: string[]
   features: string[]
   process: {
     title: string
@@ -85,6 +86,7 @@ export interface DetailService {
 export const detailServices: DetailService[] = [
   {
     slug: "thu-mua-laptop-gaming",
+    relatedArticleSlugs: ["ban-laptop-cu-ha-noi-gui-cau-hinh"],
     title: "Thu mua laptop gaming giá cao",
     description: "Thu mua laptop gaming mọi hãng MSI, Asus ROG, Acer Predator, Dell Alienware, Lenovo Legion. Giá cao nhất thị trường.",
     longDescription:
@@ -283,6 +285,7 @@ export const detailServices: DetailService[] = [
   },
   {
     slug: "thu-mua-dien-thoai",
+    relatedArticleSlugs: ["ban-iphone-cu-go-vap", "thu-mua-dien-thoai-tan-nha-tphcm", "ban-iphone-vo-man-loi-face-id"],
     title: "Thu mua điện thoại giá cao",
     description: "Thu mua điện thoại iPhone, Samsung, Oppo, Xiaomi, Vivo, Realme. Mọi tình trạng, giá cao nhất thị trường.",
     longDescription:

@@ -7,11 +7,10 @@ import { Breadcrumbs } from "@/components/breadcrumbs"
 import { ContactForm } from "@/components/contact-form"
 import { CheckCircle2, ArrowRight } from "lucide-react"
 import { detailServices } from "@/data/services"
+import newsData from "@/data/news.json"
 
 interface ServiceDetailPageProps {
-  params: {
-    slug: string
-  }
+  params: Promise<{ slug: string }>
 }
 
 export async function generateStaticParams() {
@@ -21,7 +20,8 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: ServiceDetailPageProps): Promise<Metadata> {
-  const service = detailServices.find((s) => s.slug === params.slug)
+  const { slug } = await params
+  const service = detailServices.find((entry) => entry.slug === slug)
 
   if (!service) {
     return {
@@ -45,12 +45,15 @@ export async function generateMetadata({ params }: ServiceDetailPageProps): Prom
   }
 }
 
-export default function ServiceDetailPage({ params }: ServiceDetailPageProps) {
-  const service = detailServices.find((s) => s.slug === params.slug)
+export default async function ServiceDetailPage({ params }: ServiceDetailPageProps) {
+  const { slug } = await params
+  const service = detailServices.find((entry) => entry.slug === slug)
 
   if (!service) {
     notFound()
   }
+
+  const relatedArticles = newsData.articles.filter((article) => service.relatedArticleSlugs?.includes(article.slug))
 
   return (
     <div className="flex flex-col">
@@ -77,6 +80,17 @@ export default function ServiceDetailPage({ params }: ServiceDetailPageProps) {
               <div className="prose prose-lg max-w-none text-muted-foreground">
                 <p>{service.longDescription}</p>
               </div>
+              {relatedArticles.length > 0 && (
+                <ul className="mt-4 list-disc space-y-2 pl-5">
+                  {relatedArticles.map((article) => (
+                    <li key={article.slug}>
+                      <Link href={`/tin-tuc/${article.slug}`} className="text-green-700 underline underline-offset-4">
+                        {article.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </section>
 
             {/* Features */}
